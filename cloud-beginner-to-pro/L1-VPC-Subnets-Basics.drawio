@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L1 VPC Subnets Basics" id="l1vpc">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="VPC Basics: CIDR, Subnets, IGW, NAT, Route Tables, SGs vs NACLs" style="text;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="820" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="880" y="20" width="100" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="users" value="Internet users" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.users;" vertex="1" parent="1">
+          <mxGeometry x="470" y="65" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="region" value="AWS Region (e.g. ap-southeast-1)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="930" height="720" as="geometry"/>
+        </mxCell>
+        <mxCell id="vpc" value="VPC 10.0.0.0/16 (65,536 IPs)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#8C4FFF;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="190" width="890" height="660" as="geometry"/>
+        </mxCell>
+        <mxCell id="igw" value="Internet Gateway" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.internet_gateway;" vertex="1" parent="1">
+          <mxGeometry x="475" y="170" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="aza" value="Availability Zone A" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="400" height="460" as="geometry"/>
+        </mxCell>
+        <mxCell id="azb" value="Availability Zone B" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="250" width="400" height="460" as="geometry"/>
+        </mxCell>
+        <mxCell id="pubA" value="Public subnet 10.0.1.0/24" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="280" width="360" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="pubB" value="Public subnet 10.0.2.0/24" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="280" width="360" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="privA" value="Private subnet 10.0.11.0/24" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="360" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="privB" value="Private subnet 10.0.12.0/24" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="500" width="360" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="alb" value="ALB (spans both public subnets)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.application_load_balancer;" vertex="1" parent="1">
+          <mxGeometry x="180" y="330" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="nat" value="NAT Gateway&#xa;(+ Elastic IP)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.nat_gateway;" vertex="1" parent="1">
+          <mxGeometry x="350" y="330" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="natB" value="NAT Gateway (AZ B, for HA)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.nat_gateway;" vertex="1" parent="1">
+          <mxGeometry x="800" y="330" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2A" value="EC2 app (SG: allow 443 from ALB SG)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="180" y="560" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2B" value="EC2 app" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="630" y="560" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="rds" value="RDS (no internet route)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rds;" vertex="1" parent="1">
+          <mxGeometry x="800" y="560" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="rtPub" value="Public route table&#xa;10.0.0.0/16 -&gt; local&#xa;0.0.0.0/0 -&gt; igw-xxxx" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="730" width="250" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="rtPriv" value="Private route table (one per AZ)&#xa;10.0.0.0/16 -&gt; local&#xa;0.0.0.0/0 -&gt; nat-xxxx (same AZ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#00838F;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="350" y="730" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sgnacl" value="SG = instance/ENI level, STATEFUL, allow rules only&#xa;NACL = subnet level, STATELESS, allow + deny, numbered rules&#xa;(NACL needs ephemeral ports 1024-65535 for return traffic)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="630" y="730" width="300" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; a VPC is your private network in one Region; subnets live in ONE AZ each.&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; User request enters via the Internet Gateway.&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Public RT (0.0.0.0/0 -&amp;gt; IGW) delivers it to the ALB in public subnets.&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; ALB forwards to EC2 in private subnets (SG allows only ALB SG).&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Private EC2 goes outbound (patches, APIs) via NAT GW -&amp;gt; IGW. No inbound from internet.&lt;br&gt;&lt;br&gt;&lt;b&gt;Gotchas / interview points:&lt;/b&gt;&lt;br&gt;- &quot;Public&quot; subnet = its route table points 0.0.0.0/0 to an IGW (plus public IP).&lt;br&gt;- AWS reserves 5 IPs per subnet (/24 = 251 usable).&lt;br&gt;- One NAT GW per AZ avoids cross-AZ failure + data charges; NAT GW is billed hourly + per GB.&lt;br&gt;&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L2: VPC endpoints, peering, Transit Gateway." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="150" width="370" height="520" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. HTTPS request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="users" target="igw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. public RT -&gt; ALB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="igw" target="alb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3a" value="3. forward" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;" edge="1" parent="1" source="alb" target="ec2A">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3b" value="3. forward" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="alb" target="ec2B">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="205" y="480"/><mxPoint x="560" y="480"/><mxPoint x="560" y="585"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="4. outbound only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#00838F;strokeWidth=2;dashed=1;fontSize=11;" edge="1" parent="1" source="ec2A" target="nat">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4b" value="4. NAT -&gt; IGW" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#00838F;strokeWidth=2;dashed=1;fontSize=11;" edge="1" parent="1" source="nat" target="igw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="SQL 5432/3306" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#C925D1;fontSize=11;" edge="1" parent="1" source="ec2B" target="rds">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
