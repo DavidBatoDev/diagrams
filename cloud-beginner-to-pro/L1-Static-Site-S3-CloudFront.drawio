@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L1 Static Site S3 + CloudFront">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Static Website on AWS: Route 53 + CloudFront + private S3 (OAC)" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 1 · Beginner" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="25" width="180" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="Visitor&#xa;(browser)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.user;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="awscloud" value="AWS Cloud" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="100" width="1140" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="r53" value="Route 53&#xa;Alias A/AAAA record" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.route_53;" vertex="1" parent="1">
+          <mxGeometry x="280" y="200" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="cf" value="CloudFront distribution&#xa;HTTPS, edge cache" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudfront;" vertex="1" parent="1">
+          <mxGeometry x="620" y="200" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="acm" value="ACM certificate&#xa;(must be us-east-1)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.certificate_manager_3;" vertex="1" parent="1">
+          <mxGeometry x="620" y="320" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="oac" value="Origin Access Control&#xa;(SigV4-signed requests)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="800" y="140" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="S3 bucket (private)&#xa;Block Public Access ON&#xa;Bucket policy: cloudfront.amazonaws.com&#xa;+ aws:SourceArn = distribution" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="200" width="78" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="gha" value="GitHub Actions&#xa;build + deploy job" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#24292E;fontColor=#FFFFFF;strokeColor=none;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="520" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="iam" value="IAM role (OIDC trust)&#xa;short-lived creds" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;" vertex="1" parent="1">
+          <mxGeometry x="420" y="510" width="70" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. DNS lookup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;" edge="1" parent="1" source="user" target="r53">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. Alias to d123.cloudfront.net (HTTPS)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;" edge="1" parent="1" source="r53" target="cf">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. TLS via cert" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1;endArrow=block;" edge="1" parent="1" source="acm" target="cf">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="4. Cache miss: signed GET" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;" edge="1" parent="1" source="cf" target="s3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4b" value="uses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;dashed=1;strokeColor=#E65100;" edge="1" parent="1" source="cf" target="oac">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. OIDC AssumeRole" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#6A1B9A;endArrow=block;" edge="1" parent="1" source="gha" target="iam">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. aws s3 sync ./dist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#6A1B9A;endArrow=block;" edge="1" parent="1" source="iam" target="s3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1159" y="545"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="7. create-invalidation /*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;strokeColor=#6A1B9A;endArrow=block;" edge="1" parent="1" source="iam" target="cf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="455" y="470"/><mxPoint x="690" y="470"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="Solid = request path · Dashed purple = CI/CD (async)" style="text;html=1;fontSize=11;fontColor=#555555;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="610" width="400" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; global HTTPS static site; S3 stays private, only CloudFront can read it.&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt; 1-2 Route 53 alias resolves domain to CloudFront · 3 ACM cert terminates TLS at edge · 4 on cache miss CloudFront fetches from S3 signed by OAC.&lt;br&gt;&lt;b&gt;Deploy:&lt;/b&gt; 5 GitHub Actions assumes IAM role via OIDC (no stored keys) · 6 sync files to S3 · 7 invalidate cache (first 1,000 paths/month free).&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; ACM cert for CloudFront must be in us-east-1.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; use the S3 REST endpoint + OAC, not the website endpoint (website endpoint is HTTP-only and needs a public bucket). OAC replaces legacy OAI.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; SPAs need a default root object + custom error response (403/404 to /index.html); prefer hashed filenames over wide invalidations.&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L2: add WAF, CloudFront Functions for headers/redirects, and Terraform." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#F5F5F5;strokeColor=#9E9E9E;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="650" width="1320" height="220" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
