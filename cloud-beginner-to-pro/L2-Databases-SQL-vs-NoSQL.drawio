@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L2 Databases SQL vs NoSQL" id="l2db">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Choosing a Database on AWS: SQL vs NoSQL vs Cache vs Search" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1BA1E2;fontColor=#ffffff;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="940" y="20" width="100" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="region" value="AWS Region" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="80" width="720" height="800" as="geometry"/>
+        </mxCell>
+        <mxCell id="app" value="App / Lambda" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="cache" value="ElastiCache (Valkey/Redis)&#xa;cache-aside, TTL" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elasticache;" vertex="1" parent="1">
+          <mxGeometry x="320" y="130" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="aurora" value="Aurora / RDS writer&#xa;(relational, ACID, joins)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.aurora;" vertex="1" parent="1">
+          <mxGeometry x="320" y="330" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="replica" value="Read replicas (up to 15)&#xa;reader endpoint" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rds;" vertex="1" parent="1">
+          <mxGeometry x="560" y="330" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="ddb" value="DynamoDB&#xa;(key-value, any scale)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;" vertex="1" parent="1">
+          <mxGeometry x="320" y="530" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="ddbdesign" value="&lt;b&gt;Single-table design&lt;/b&gt;&lt;br&gt;PK = USER#123 | SK = ORDER#2026-11&lt;br&gt;GSI1: PK = STATUS, SK = date&lt;br&gt;High-cardinality PK avoids hot partitions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6FA;strokeColor=#C925D1;align=left;spacingLeft=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="515" width="270" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="search" value="OpenSearch Service&#xa;full-text + k-NN vectors" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elasticsearch_service;" vertex="1" parent="1">
+          <mxGeometry x="320" y="730" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai" value="&lt;b&gt;AI / RAG&lt;/b&gt;&lt;br&gt;Embeddings stored as vectors;&lt;br&gt;Claude answers from top-k hits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D97757;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="480" y="725" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. GET key" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="app" target="cache">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="92" y="162"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="2. miss: SQL query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="app" target="aurora">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. app SETs result (TTL)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="aurora" target="cache">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="async replication" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="aurora" target="replica">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="4. GetItem / Query by key" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="app" target="ddb">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="92" y="562"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="5. Streams / zero-ETL sync" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="ddb" target="search">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="6. search / vector query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="app" target="search">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="92" y="762"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;dashed=1;" edge="1" parent="1" source="search" target="ai">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="flowtitle" value="Decide by access pattern" style="text;html=1;fontSize=15;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="770" y="85" width="290" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="q1" value="Joins, transactions, ad-hoc SQL?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="770" y="125" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" value="Aurora / RDS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6FA;strokeColor=#C925D1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="150" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="q2" value="Known key lookups, huge scale?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="770" y="265" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" value="DynamoDB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6FA;strokeColor=#C925D1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="290" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="q3" value="Hot reads, sub-ms latency?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="770" y="405" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" value="+ ElastiCache" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6FA;strokeColor=#C925D1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="430" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="q4" value="Full-text or vector search?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="770" y="545" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a4" value="+ OpenSearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6FA;strokeColor=#C925D1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="570" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="f1" value="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q1" target="a1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2" value="no" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q1" target="q2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f3" value="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q2" target="a2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f4" value="then" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q2" target="q3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f5" value="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q3" target="a3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f6" value="then" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q3" target="q4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f7" value="yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="q4" target="a4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; pick the store by access pattern, not by habit; mix them (polyglot persistence).&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt;&lt;br&gt;1-3. Cache-aside: read cache, on miss query Aurora, write back with TTL.&lt;br&gt;4. DynamoDB: design keys from queries first; add GSIs for alternate lookups.&lt;br&gt;5-6. Sync data to OpenSearch for text/vector search (RAG).&lt;br&gt;&lt;br&gt;&lt;b&gt;Gotchas:&lt;/b&gt;&lt;br&gt;- Replicas are async: replica lag means stale reads.&lt;br&gt;- GSIs are eventually consistent; a low-cardinality PK creates hot partitions.&lt;br&gt;- Cache invalidation: delete/expire keys on writes.&lt;br&gt;&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L3: Multi-AZ, Aurora Global Database, DynamoDB Global Tables." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#666666;align=left;verticalAlign=top;spacing=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="85" width="290" height="560" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
