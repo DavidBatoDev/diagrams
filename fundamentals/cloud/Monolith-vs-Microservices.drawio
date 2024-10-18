@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Monolith vs Microservices">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Monolith vs Modular Monolith vs Microservices" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="640" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="Intermediate" style="rounded=1;arcSize=50;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="700" y="26" width="120" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="m_grp" value="A. Monolith (1 deployable, 1 DB)" style="rounded=1;arcSize=4;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="380" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_client" value="Client" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="170" y="120" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_app" value="App process&#xa;UI + Orders + Users + Billing&#xa;(shared code, in-process calls)" style="rounded=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="100" y="220" width="260" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_db" value="Single shared DB&#xa;(any module reads any table)" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;size=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="410" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="mm_grp" value="B. Modular Monolith (1 deployable, enforced modules)" style="rounded=1;arcSize=4;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontStyle=1;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="440" y="80" width="400" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="mm_client" value="Client" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="580" y="120" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="mm_orders" value="Orders module&#xa;(public API only)" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="470" y="220" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="mm_users" value="Users module&#xa;(public API only)" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="660" y="220" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="mm_db" value="One DB, schema per module&#xa;(no cross-module joins)" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;size=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="550" y="410" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ms_grp" value="C. Microservices (N deployables, DB per service)" style="rounded=1;arcSize=4;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="860" y="80" width="500" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_client" value="Client" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="880" y="120" width="100" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_gw" value="API Gateway&#xa;auth, routing, rate limit" style="rounded=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="110" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_orders" value="Orders svc" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="890" y="240" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_users" value="Users svc" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="240" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_bus" value="Event broker&#xa;(Kafka / SNS+SQS)" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="890" y="350" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_notif" value="Notify svc" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="350" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_db1" value="Orders DB" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;size=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="890" y="460" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_db2" value="Users DB" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;size=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="460" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ms_db3" value="Notify DB" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;size=10;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="460" width="100" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="1 HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="m_client" target="m_app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2 function call + SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="m_app" target="m_db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="1 HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="mm_client" target="mm_orders">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="2 interface call" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="mm_orders" target="mm_users">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="3 own schema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="mm_orders" target="mm_db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5b" value="3 own schema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="mm_users" target="mm_db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="1 HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_client" target="ms_gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="2 route" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_gw" target="ms_orders">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="3 sync gRPC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_orders" target="ms_users">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" value="4 OrderPlaced" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#d79b00;" edge="1" parent="1" source="ms_orders" target="ms_bus">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="5 async consume" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#d79b00;" edge="1" parent="1" source="ms_bus" target="ms_notif">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="owns" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_bus" target="ms_db1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" value="owns" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_users" target="ms_db2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" value="owns" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="ms_notif" target="ms_db3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; three ways to draw service boundaries. A monolith ships one unit; a modular monolith ships one unit with enforced module boundaries; microservices ship each service independently with its own data.&lt;br&gt;&lt;b&gt;Flow (C):&lt;/b&gt; 1 client calls the API gateway; 2 gateway routes to Orders; 3 Orders calls Users synchronously (REST/gRPC); 4 Orders publishes OrderPlaced; 5 Notify consumes it asynchronously (dashed = async).&lt;br&gt;&lt;b&gt;Data ownership:&lt;/b&gt; only the owning service touches its DB; others go through its API or events (no shared tables).&lt;br&gt;&lt;b&gt;When to split:&lt;/b&gt; independent scaling or release cadence, separate team ownership, clear bounded contexts. Start modular, extract later (strangler fig).&lt;br&gt;&lt;b&gt;Gotcha 1:&lt;/b&gt; distributed costs: network latency and partial failure (timeouts, retries, circuit breakers), tracing, more infra and on-call.&lt;br&gt;&lt;b&gt;Gotcha 2:&lt;/b&gt; no cross-service ACID transactions; use sagas, idempotent consumers and the outbox pattern; expect eventual consistency.&lt;br&gt;&lt;b&gt;Gotcha 3:&lt;/b&gt; services sharing one DB or chained sync calls = a distributed monolith (worst of both).&lt;br&gt;&lt;b&gt;Next -&amp;gt;&lt;/b&gt; Saga + Outbox pattern, service mesh, Event-driven architecture." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;rounded=1;fillColor=#ffffff;strokeColor=#999999;spacing=10;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="590" width="1320" height="280" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
