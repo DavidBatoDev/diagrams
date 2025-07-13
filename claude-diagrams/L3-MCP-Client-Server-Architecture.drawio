@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L3 MCP Client-Server Architecture" id="mcp-l3">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Model Context Protocol (MCP): Client-Server Architecture" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="820" y="25" width="100" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="host" value="MCP Host (Claude Code / Claude Desktop)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;verticalAlign=top;fontStyle=1;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="360" height="500" as="geometry"/>
+        </mxCell>
+        <mxCell id="llm" value="Claude (LLM)&#xa;decides which tools to call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="80" y="130" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="clientA" value="MCP Client A&#xa;(1:1 with Server A)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="clientB" value="MCP Client B&#xa;(1:1 with Server B)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="360" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="consent" value="User consent / tool approval UI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="480" width="280" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="serverA" value="Local MCP Server A&#xa;(subprocess, stdio)&#xa;Tools | Resources | Prompts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="560" y="230" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="serverB" value="Remote MCP Server B&#xa;(Streamable HTTP endpoint)&#xa;Tools | Resources | Prompts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="560" y="350" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="authz" value="OAuth 2.1 Authorization Server&#xa;(PKCE, protected resource metadata)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="560" y="490" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="prims" value="Server primitives:&#xa;Tools = model-invoked actions&#xa;Resources = app-attached context (URIs)&#xa;Prompts = user-invoked templates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="260" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="fs" value="Local files / Git repo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="960" y="245" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="rds" value="Amazon RDS (Postgres)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rds;" vertex="1" parent="1">
+          <mxGeometry x="960" y="340" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="saas" value="SaaS REST API&#xa;(e.g. GitHub, Jira)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="345" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="1. initialize + capabilities" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;startArrow=classic;" edge="1" parent="1" source="clientA" target="serverA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. JSON-RPC over stdio" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="serverA" target="fs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. OAuth: 401 then token" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;" edge="1" parent="1" source="clientB" target="authz">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="460" y="390"/><mxPoint x="460" y="520"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="4. tools/call (HTTP POST, Bearer)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;startArrow=classic;" edge="1" parent="1" source="clientB" target="serverB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. query DB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="serverB" target="rds">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5b" value="5. call API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="serverB" target="saas">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="880" y="420"/><mxPoint x="1180" y="420"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="6. tool result to Claude" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;" edge="1" parent="1" source="clientA" target="llm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="notifications (list_changed, progress)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;" edge="1" parent="1" source="prims" target="llm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; MCP is an open JSON-RPC 2.0 protocol; a host runs one client per server.&lt;br&gt;1. Client and server handshake (initialize) and negotiate capabilities.&lt;br&gt;2. Local servers run as subprocesses over stdio; 3. remote servers use Streamable HTTP + OAuth 2.1 (PKCE).&lt;br&gt;4-5. Claude picks a tool; the server wraps a DB/API and runs it; 6. result returns into the context.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; stdio servers must never write logs to stdout (corrupts JSON-RPC); log to stderr.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; Streamable HTTP replaced the old HTTP+SSE transport (2025-03-26 spec).&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; tool output is untrusted (prompt injection); no token passthrough to upstream APIs.&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L4: building a production MCP server (auth, rate limits, observability)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="1220" height="200" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
