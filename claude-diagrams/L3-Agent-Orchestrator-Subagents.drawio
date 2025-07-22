@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L3 Agent Orchestrator + Subagents">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Multi-Agent Orchestration: Orchestrator + Subagents" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="25" width="120" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="&lt;b&gt;User / Task&lt;/b&gt;&lt;br&gt;broad, parallelizable goal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="140" width="170" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="orch" value="&lt;b&gt;Orchestrator agent&lt;/b&gt; (lead)&lt;br&gt;plans, decomposes, delegates&lt;br&gt;holds the main context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="250" y="120" width="230" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="sa1" value="&lt;b&gt;Subagent A: research&lt;/b&gt;&lt;br&gt;own context window&lt;br&gt;tools: Read, Grep, WebSearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="sa2" value="&lt;b&gt;Subagent B: code&lt;/b&gt;&lt;br&gt;own context window&lt;br&gt;tools: Read, Edit, Bash (scoped)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="560" y="230" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="sa3" value="&lt;b&gt;Subagent C: review / test&lt;/b&gt;&lt;br&gt;own context window&lt;br&gt;tools: Read-only + test runner" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="560" y="360" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="synth" value="&lt;b&gt;Synthesize&lt;/b&gt;&lt;br&gt;orchestrator merges condensed results, resolves conflicts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="880" y="230" width="190" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="hitl" value="&lt;b&gt;Human-in-the-loop&lt;/b&gt;&lt;br&gt;approve risky actions (deploy, delete, spend)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="880" y="380" width="190" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="out" value="&lt;b&gt;Final result&lt;/b&gt;&lt;br&gt;answer / PR / report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="880" y="520" width="190" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="skills" value="&lt;b&gt;Skills&lt;/b&gt;&lt;br&gt;SKILL.md packages; only name + description preloaded, body loaded on demand" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="30" y="280" width="190" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="memory" value="&lt;b&gt;Memory&lt;/b&gt;&lt;br&gt;CLAUDE.md / memory files / external store; persists across sessions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="250" y="300" width="230" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="bedrock" value="Amazon Bedrock&#xa;(Claude + AgentCore runtime)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#01A88D;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;" vertex="1" parent="1">
+          <mxGeometry x="330" y="440" width="64" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="when" value="&lt;b&gt;Single vs multi-agent&lt;/b&gt;&lt;br&gt;&lt;b&gt;Single agent&lt;/b&gt;: sequential, tightly coupled work (most coding edits), shared state, low cost. Start here.&lt;br&gt;&lt;b&gt;Multi-agent&lt;/b&gt;: breadth-first, independent subtasks (research, parallel search, large reviews), context would overflow one window.&lt;br&gt;&lt;b&gt;Cost&lt;/b&gt;: multi-agent uses many times more tokens (Anthropic research system ~15x a chat) - only worth it for high-value tasks." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="640" width="780" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is&lt;/b&gt;: a lead agent splits a task and delegates to subagents, each with an isolated context, its own prompt and a scoped tool set.&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow&lt;/b&gt;&lt;br&gt;1. User gives task to orchestrator&lt;br&gt;2. Orchestrator writes focused briefs and spawns subagents in parallel&lt;br&gt;3. Subagents work independently; only their final message returns&lt;br&gt;4. Condensed summaries flow back for synthesis&lt;br&gt;5. Risky actions gated by human approval&lt;br&gt;6. Final result delivered&lt;br&gt;&lt;br&gt;&lt;b&gt;Gotchas / interview points&lt;/b&gt;&lt;br&gt;- Subagents do not see the parent conversation: the brief must be self-contained.&lt;br&gt;- Least privilege: scope tools per subagent (reviewer = read-only).&lt;br&gt;- Parallel writers to the same files conflict; parallelize reads, serialize writes.&lt;br&gt;&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L4: evals, tracing and guardrails for agent systems." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="100" width="270" height="680" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. task" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="user" target="orch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2a" value="2. brief" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="orch" target="sa1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2b" value="2. brief" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="orch" target="sa2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2c" value="2. brief" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="orch" target="sa3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3a" value="4. summary" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="sa1" target="synth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3b" value="4. summary" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="sa2" target="synth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3c" value="4. summary" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="sa3" target="synth">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. approve?" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="synth" target="hitl">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. deliver" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="hitl" target="out">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eskill" value="load on demand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="skills" target="orch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="emem" value="read / write" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;startArrow=block;dashed=1;" edge="1" parent="1" source="memory" target="orch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ebed" value="e.g. AgentCore Memory" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="bedrock" target="memory">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
