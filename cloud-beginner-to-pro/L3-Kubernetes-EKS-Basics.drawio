@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L3 Kubernetes on EKS Basics" id="l3eks">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Kubernetes on Amazon EKS: Control Plane, Nodes, Pods, Ingress, IRSA/Pod Identity, HPA" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7157B;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="940" y="20" width="110" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="dev" value="Developer / CI&#xa;(kubectl, Helm, GitOps)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="125" width="110" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="users" value="Users" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;" vertex="1" parent="1">
+          <mxGeometry x="45" y="535" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="region" value="AWS Region" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="75" width="870" height="805" as="geometry"/>
+        </mxCell>
+        <mxCell id="eksIcon" value="Amazon EKS" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eks;" vertex="1" parent="1">
+          <mxGeometry x="180" y="115" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cp" value="&lt;b&gt;EKS control plane (AWS-managed)&lt;/b&gt;&#xa;API server + etcd + scheduler + controllers&#xa;Multi-AZ, runs in an AWS-owned account" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="110" width="300" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="iamIcon" value="IAM role&#xa;(IRSA / Pod Identity)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;" vertex="1" parent="1">
+          <mxGeometry x="640" y="110" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3Icon" value="Amazon S3&#xa;(any AWS API)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="760" y="110" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ecrIcon" value="Amazon ECR&#xa;(images)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecr;" vertex="1" parent="1">
+          <mxGeometry x="900" y="110" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="vpc" value="Your VPC (worker nodes / pods in private subnets across AZs)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="170" y="240" width="835" height="625" as="geometry"/>
+        </mxCell>
+        <mxCell id="albIcon" value="ALB&#xa;(created by AWS LB Controller)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_load_balancing;" vertex="1" parent="1">
+          <mxGeometry x="200" y="535" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ingress" value="&lt;b&gt;Ingress&lt;/b&gt; (ingressClassName: alb)&#xa;LB Controller pod reconciles it" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="190" y="300" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="svc" value="&lt;b&gt;Service&lt;/b&gt; (ClusterIP)&#xa;stable name, selects pods by label" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="190" y="400" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="hpa" value="&lt;b&gt;HPA&lt;/b&gt; (needs metrics-server)&#xa;CPU 70% -&gt; adjust Deployment replicas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="190" y="660" width="200" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="mng" value="Managed node group (EC2, ASG under the hood)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;verticalAlign=top;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="430" y="290" width="270" height="270" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2Icon" value="EC2 node&#xa;(kubelet + VPC CNI)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=10;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="320" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="deploy" value="&lt;b&gt;Deployment&lt;/b&gt; web (replicas: 3)&#xa;-&gt; ReplicaSet -&gt; Pods" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="520" y="320" width="165" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="podA" value="Pod web-1&#xa;(VPC IP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="445" y="420" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="podB" value="Pod web-2&#xa;(VPC IP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="575" y="420" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="sa" value="ServiceAccount -&gt; IAM role&#xa;(Pod Identity agent / IRSA OIDC)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="445" y="495" width="240" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="fg" value="Fargate profile (namespace/label selector)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;verticalAlign=top;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="725" y="290" width="265" height="270" as="geometry"/>
+        </mxCell>
+        <mxCell id="fgIcon" value="AWS Fargate" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=10;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.fargate;" vertex="1" parent="1">
+          <mxGeometry x="740" y="320" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="podC" value="Pod web-3&#xa;1 pod = 1 isolated microVM&#xa;no DaemonSets, no nodes to patch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="740" y="420" width="235" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="karp" value="&lt;b&gt;Karpenter&lt;/b&gt; (NodePool + EC2NodeClass)&#xa;Watches Pending pods -&gt; launches right-sized EC2 (Spot/On-Demand), consolidates idle nodes.&#xa;EKS Auto Mode = AWS runs Karpenter, LB controller, CNI for you." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;align=left;spacingLeft=70;" vertex="1" parent="1">
+          <mxGeometry x="430" y="620" width="560" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="karpIcon" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=10;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="445" y="643" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="note" value="Subnets need tags for ALB discovery: kubernetes.io/role/elb (public) or kubernetes.io/role/internal-elb (private)." style="text;html=1;whiteSpace=wrap;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="190" y="760" width="520" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; EKS = AWS runs the Kubernetes control plane; you choose how nodes run (managed node groups, Karpenter, Fargate, or Auto Mode).&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt;&lt;br&gt;1. kubectl/CI applies a Deployment to the API server&lt;br&gt;2. Scheduler places pods on EC2 or Fargate&lt;br&gt;3. LB Controller turns the Ingress into an ALB&lt;br&gt;4-5. Users -&gt; ALB -&gt; pod IPs (target-type ip)&lt;br&gt;6. Pods get AWS creds via ServiceAccount role (no node keys)&lt;br&gt;7. HPA scales replicas; 8. Karpenter adds nodes for Pending pods&lt;br&gt;&lt;br&gt;&lt;b&gt;Gotchas / interview:&lt;/b&gt;&lt;br&gt;- HPA scales pods, not nodes; pair with Karpenter / Cluster Autoscaler&lt;br&gt;- Pod Identity (newer) vs IRSA (OIDC provider + trust policy per cluster)&lt;br&gt;- VPC CNI gives each pod a VPC IP: plan subnet size / prefix delegation&lt;br&gt;&lt;br&gt;&lt;b&gt;Next level -&gt;&lt;/b&gt; L4: GitOps (Argo CD), service mesh, observability on EKS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="75" width="345" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. kubectl apply" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="dev" target="cp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. schedule pods" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="cp" target="deploy">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. provision ALB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="ingress" target="albIcon">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="180" y="325"/><mxPoint x="180" y="565"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="4. HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="users" target="albIcon">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. to pod IPs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="albIcon" target="podA">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="410" y="580"/><mxPoint x="410" y="442"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eSvc" value="selects" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;fontSize=9;strokeColor=#6C8EBF;" edge="1" parent="1" source="svc" target="podA">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. AssumeRole creds" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;strokeColor=#B85450;" edge="1" parent="1" source="sa" target="iamIcon">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="710" y="517"/><mxPoint x="710" y="230"/><mxPoint x="670" y="230"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eS3" value="call AWS APIs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=9;" edge="1" parent="1" source="iamIcon" target="s3Icon">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="7. scale replicas" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;strokeColor=#9673A6;" edge="1" parent="1" source="hpa" target="podB">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="410" y="687"/><mxPoint x="410" y="600"/><mxPoint x="630" y="600"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="8. add nodes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="karp" target="mng">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="eEcr" value="pull image" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;fontSize=9;" edge="1" parent="1" source="ecrIcon" target="fg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
