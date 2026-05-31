@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="CAP and Consistency Models">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="CAP, PACELC &amp;amp; Consistency Models - mapped to AWS" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="760" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="Intermediate" style="rounded=1;arcSize=50;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="790" y="22" width="120" height="28" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="grpA" value="Theory: CAP + PACELC" style="rounded=1;arcSize=3;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="20" y="70" width="420" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="capC" value="C - Consistency&#xa;(every read sees latest write)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="140" y="110" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="capA" value="A - Availability&#xa;(every request answered)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="capP" value="P - Partition tolerance&#xa;(network splits happen)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="250" y="250" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="eCA" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="capC" target="capA"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eCP" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="capC" target="capP"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="eAP" value="during partition: pick C or A" style="endArrow=none;html=1;fontSize=10;" edge="1" parent="1" source="capA" target="capP"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="pacelc" value="&lt;b&gt;PACELC&lt;/b&gt;: if Partition -&amp;gt; A vs C;&lt;br&gt;Else (normal ops) -&amp;gt; Latency vs Consistency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="380" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="models" value="&lt;b&gt;Consistency models&lt;/b&gt;&lt;br&gt;Strong: read returns latest committed write&lt;br&gt;Read-your-writes: a client always sees its own writes&lt;br&gt;Eventual: replicas converge; stale reads possible" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="395" width="380" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="grpB" value="Replication patterns" style="rounded=1;arcSize=3;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="460" y="70" width="460" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="client" value="Client" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="480" y="230" width="90" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="leader" value="Leader&#xa;(accepts writes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="225" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fsync" value="Follower (sync)&#xa;ack before commit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="790" y="110" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fasync" value="Follower (async)&#xa;may lag" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="790" y="340" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="quorum" value="Quorum: W + R &amp;gt; N gives overlap = latest value read&#xa;(e.g. N=3, W=2, R=2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="480" y="430" width="430" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="f1" value="1 write" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="client" target="leader"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2" value="2 sync replicate" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="leader" target="fsync"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f3" value="3 ack -&amp;gt; commit" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=11;exitX=0;exitY=0.75;entryX=0.5;entryY=0;" edge="1" parent="1" source="fsync" target="leader"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f4" value="4 async replicate" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dashed=1;fontSize=11;" edge="1" parent="1" source="leader" target="fasync"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f5" value="5 read (maybe stale)" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dashed=1;fontSize=11;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="client" target="fasync"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="grpC" value="AWS examples" style="rounded=1;arcSize=3;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="940" y="70" width="440" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="rds" value="RDS Multi-AZ" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.rds;" vertex="1" parent="1">
+          <mxGeometry x="960" y="105" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="rdsT" value="Sync standby in another AZ; automatic failover. Instance deployment: standby not readable. Multi-AZ DB cluster: 2 readable standbys." style="text;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="100" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="aur" value="Aurora replicas" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.aurora;" vertex="1" parent="1">
+          <mxGeometry x="960" y="195" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="aurT" value="Storage replicated 6 ways / 3 AZs (4/6 write quorum). Up to 15 readers share storage; reader lag usually &amp;lt;100 ms (eventual reads)." style="text;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="190" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ddb" value="DynamoDB reads" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;" vertex="1" parent="1">
+          <mxGeometry x="960" y="290" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ddbT" value="Eventual by default; ConsistentRead=true for strong (2x RCU, not on GSIs). Writes durable in 3 AZs before ack." style="text;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="285" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="gt" value="Global tables" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;" vertex="1" parent="1">
+          <mxGeometry x="960" y="390" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="gtT" value="Multi-Region, multi-active. Default: async replication, last-writer-wins (eventual). Optional multi-Region strong consistency (MRSC) trades write latency." style="text;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="385" width="340" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1" value="sync" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;strokeColor=#82b366;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" edge="1" parent="1" source="fsync" target="rds"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="m2" value="async" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;dashed=1;fontSize=10;strokeColor=#d79b00;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="fasync" target="gt"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; CAP says a partitioned system must choose consistency or availability; PACELC adds the everyday latency vs consistency trade-off.&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt; 1 client writes to leader -&amp;gt; 2 leader ships to sync follower -&amp;gt; 3 ack, then commit (no data loss on failover) -&amp;gt; 4 async follower catches up later -&amp;gt; 5 reads from it may be stale.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; RDS Multi-AZ is for HA, not read scaling (use read replicas, which are async).&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; DynamoDB strong reads are per-Region and unavailable on GSIs; global tables default to last-writer-wins.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; read-your-writes is often enough - route a user's reads to the leader right after they write.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; quorum W + R &amp;gt; N gives strong reads; lowering W or R trades consistency for latency.&lt;br&gt;&lt;b&gt;Next -&amp;gt;&lt;/b&gt; Caching &amp;amp; invalidation (ElastiCache), then distributed transactions / sagas." style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#232F3E;align=left;verticalAlign=top;spacing=12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="20" y="530" width="1360" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" value="Legend: solid arrow = synchronous path, dashed arrow = asynchronous path, numbers = flow order. Purple = theory, green = sync/consistent, orange = async/eventual." style="text;html=1;whiteSpace=wrap;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="20" y="745" width="1360" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
