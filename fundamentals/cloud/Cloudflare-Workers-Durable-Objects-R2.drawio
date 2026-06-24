@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Cloudflare Workers, Durable Objects and R2">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Cloudflare Edge Platform: Workers, Durable Objects, R2" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="Intermediate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="25" width="120" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="Client&#xa;(browser / app)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge" value="Cloudflare global network (anycast)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff5eb;strokeColor=#F38020;dashed=1;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="90" width="1160" height="520" as="geometry"/>
+        </mxCell>
+        <mxCell id="dns" value="DNS&#xa;(proxied record)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F38020;fontColor=#ffffff;strokeColor=#c0611a;" vertex="1" parent="1">
+          <mxGeometry x="230" y="150" width="130" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="waf" value="WAF / DDoS&#xa;Bot mgmt, rate limits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F38020;fontColor=#ffffff;strokeColor=#c0611a;" vertex="1" parent="1">
+          <mxGeometry x="230" y="330" width="130" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="cdn" value="CDN cache&#xa;(Cache API / rules)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F38020;fontColor=#ffffff;strokeColor=#c0611a;" vertex="1" parent="1">
+          <mxGeometry x="230" y="500" width="130" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="worker" value="Worker&#xa;(V8 isolate, runs in every PoP;&#xa;stateless, fetch/scheduled/queue handlers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbe5d6;strokeColor=#F38020;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="320" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="do" value="Durable Object (one instance per ID, globally)&#xa;single-threaded, strongly consistent storage&#xa;WebSocket Hibernation API, alarms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="760" y="130" width="280" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="R2 object storage&#xa;S3-compatible API, no egress fees" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="250" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="kv" value="Workers KV&#xa;global key-value, eventually consistent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="335" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1" value="D1&#xa;serverless SQLite database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="420" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="queue" value="Queues&#xa;(at-least-once, batched)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="760" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="consumer" value="Consumer Worker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbe5d6;strokeColor=#F38020;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="510" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="tunnel" value="Cloudflare Tunnel&#xa;(cloudflared, outbound-only)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="440" y="660" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="origin" value="Private origin&#xa;(VM / container, no public IP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="760" y="660" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; serverless compute + storage running on Cloudflare's edge network.&lt;br&gt;1-3: DNS resolves to anycast IP; WAF filters; cache serves hits.&lt;br&gt;4: Worker runs code in the PoP nearest the user.&lt;br&gt;5: Same DO ID always routes to one instance - rooms, counters, locks.&lt;br&gt;6-8: bindings to R2 (blobs), KV (read-heavy config), D1 (SQL).&lt;br&gt;9-10: Queue decouples slow work to a consumer Worker (async).&lt;br&gt;11: Tunnel exposes origin without opening inbound ports.&lt;br&gt;&lt;b&gt;Gotchas:&lt;/b&gt; KV is eventually consistent (use DO for strong consistency); hibernating DOs drop in-memory state - persist it; Queues may redeliver, make consumers idempotent.&lt;br&gt;&lt;b&gt;Next -&amp;gt;&lt;/b&gt; Workers AI / Vectorize, Hyperdrive to external Postgres." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;align=left;verticalAlign=top;spacing=10;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="640" width="320" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1 resolve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="user" target="dns">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2 HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="user" target="waf">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3 cache check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="waf" target="cdn">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="4 invoke" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="waf" target="worker">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5 stub.fetch / RPC, WS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="worker" target="do">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6 get/put" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="worker" target="r2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="7 read" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="worker" target="kv">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="8 SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="worker" target="d1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" value="9 send" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="worker" target="queue">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="10 batch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="queue" target="consumer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="11 fetch origin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="worker" target="tunnel">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" value="outbound conn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;startArrow=block;" edge="1" parent="1" source="origin" target="tunnel">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
