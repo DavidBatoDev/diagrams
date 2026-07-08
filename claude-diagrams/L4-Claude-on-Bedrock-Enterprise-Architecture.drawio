@@ -1,0 +1,123 @@
+<mxfile host="drawio" version="24.7.0">
+  <diagram name="L4 Claude on Bedrock - Enterprise" id="l4-bedrock">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Enterprise Claude on Amazon Bedrock - Private, Governed, Observable" style="text;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 4 - PRO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1A2E;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=14;arcSize=30;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="25" width="160" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="users" value="Enterprise users&#xa;(SSO / Cognito)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.users;" vertex="1" parent="1">
+          <mxGeometry x="60" y="240" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud" value="AWS Cloud (workload account)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="170" y="90" width="830" height="780" as="geometry"/>
+        </mxCell>
+        <mxCell id="region" value="Region: us-east-1 (source Region)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="130" width="790" height="720" as="geometry"/>
+        </mxCell>
+        <mxCell id="vpc" value="VPC (no NAT path to Bedrock)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="170" width="360" height="450" as="geometry"/>
+        </mxCell>
+        <mxCell id="pubsub" value="Public subnet" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="210" width="320" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="privsub" value="Private subnets (multi-AZ)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="360" width="320" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="alb" value="ALB (HTTPS, WAF)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.application_load_balancer;" vertex="1" parent="1">
+          <mxGeometry x="360" y="240" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ecs" value="App on ECS Fargate&#xa;(task role)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecs;" vertex="1" parent="1">
+          <mxGeometry x="270" y="420" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="vpce" value="Interface endpoint&#xa;bedrock-runtime&#xa;(PrivateLink + policy)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.endpoints;" vertex="1" parent="1">
+          <mxGeometry x="450" y="420" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="bedrock" value="Amazon Bedrock&#xa;Converse API" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#01A88D;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="claude" value="Claude (Anthropic)&#xa;via inference profile ID" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5E6DA;strokeColor=#D97757;fontColor=#5A2E1A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="180" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="guard" value="Bedrock Guardrails&#xa;content, PII, denied topics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#5C4A00;" vertex="1" parent="1">
+          <mxGeometry x="800" y="280" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cris" value="Cross-Region inference&#xa;geo profile (e.g. us.*)&#xa;routes to us-east-2 / us-west-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#3D2350;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="370" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="kb" value="Bedrock Knowledge Base&#xa;(vector store: OpenSearch&#xa;Serverless / S3 Vectors)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontColor=#1B3A66;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="610" y="390" width="160" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="S3 source docs&#xa;(SSE-KMS)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="660" y="520" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="iam" value="IAM least privilege&#xa;InvokeModel on profile&#xa;+ model ARNs only" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;" vertex="1" parent="1">
+          <mxGeometry x="270" y="680" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="kms" value="AWS KMS&#xa;(customer managed keys)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;" vertex="1" parent="1">
+          <mxGeometry x="450" y="680" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="trail" value="CloudTrail&#xa;(API calls, no prompts)" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;" vertex="1" parent="1">
+          <mxGeometry x="640" y="680" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cw" value="CloudWatch&#xa;invocation logs + metrics" style="sketch=0;points=[];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;" vertex="1" parent="1">
+          <mxGeometry x="850" y="680" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#232F3E;" edge="1" parent="1" source="users" target="alb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. route" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#232F3E;" edge="1" parent="1" source="alb" target="ecs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. SigV4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#232F3E;" edge="1" parent="1" source="ecs" target="vpce">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="4. PrivateLink" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#8C4FFF;" edge="1" parent="1" source="vpce" target="bedrock">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. retrieve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#6C8EBF;" edge="1" parent="1" source="bedrock" target="kb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. check in/out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#D6B656;" edge="1" parent="1" source="bedrock" target="guard">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="7. invoke" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#D97757;" edge="1" parent="1" source="bedrock" target="claude">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="8. burst" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeWidth=2;strokeColor=#9673A6;" edge="1" parent="1" source="claude" target="cris">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="980" y="215"/><mxPoint x="980" y="405"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="ingest sync" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#7AA116;" edge="1" parent="1" source="s3" target="kb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="task role" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#DD344C;" edge="1" parent="1" source="iam" target="ecs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="encrypt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#DD344C;" edge="1" parent="1" source="kms" target="s3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="480" y="640"/><mxPoint x="690" y="640"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="API audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#E7157B;" edge="1" parent="1" source="bedrock" target="trail">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="590" y="280"/><mxPoint x="590" y="660"/><mxPoint x="670" y="660"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="invocation logs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;strokeColor=#E7157B;" edge="1" parent="1" source="bedrock" target="cw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="790" y="300"/><mxPoint x="790" y="650"/><mxPoint x="880" y="650"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; Claude on Bedrock with no public internet path, least-privilege IAM, grounded answers (RAG) and full audit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt;&lt;br&gt;1-2. Users hit ALB; it routes to ECS tasks in private subnets.&lt;br&gt;3-4. App signs Converse calls with its task role; traffic stays on PrivateLink.&lt;br&gt;5. Knowledge Base retrieves chunks indexed from S3.&lt;br&gt;6. Guardrail (guardrailIdentifier + version) screens prompt and response.&lt;br&gt;7-8. Claude is called by inference profile ID; geo profile spreads load across Regions in that geography.&lt;br&gt;&lt;br&gt;&lt;b&gt;Gotchas / interview points:&lt;/b&gt;&lt;br&gt;- Invocation logging is OFF by default; enable it to CloudWatch/S3. CloudTrail logs API calls, not prompt bodies.&lt;br&gt;- Cross-Region inference IAM must allow the inference profile AND the model ARN in every destination Region (watch SCP Region denies).&lt;br&gt;- Endpoint policy + aws:SourceVpce condition stop calls from outside the VPC.&lt;br&gt;- Bedrock does not use your prompts to train models; CMKs cover KB, S3 and logs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; L5: multi-account landing zone, AgentCore agents, evals and cost guardrails." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#F8F9FA;strokeColor=#ADB5BD;fontSize=12;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="90" width="360" height="780" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
