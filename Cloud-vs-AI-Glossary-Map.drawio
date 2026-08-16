@@ -1,0 +1,136 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="glossary" name="Cloud vs AI Glossary Map">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Cloud vs AI Glossary Map: how the terms connect" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="640" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="Level: Beginner" style="rounded=1;arcSize=50;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="680" y="20" width="140" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="region" value="Region (e.g. ap-southeast-1)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="80" width="640" height="460" as="geometry"/>
+        </mxCell>
+        <mxCell id="vpc" value="VPC (private network)" style="points=[];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="130" width="300" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2" value="Compute (EC2)&#xa;runs your app/agent" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="190" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="Storage (S3)&#xa;docs / files" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" vertex="1" parent="1">
+          <mxGeometry x="450" y="150" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sqs" value="Queue (SQS)&#xa;async jobs" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sqs;" vertex="1" parent="1">
+          <mxGeometry x="450" y="300" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="bedrock" value="Amazon Bedrock&#xa;hosts models" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#01A88D;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;" vertex="1" parent="1">
+          <mxGeometry x="170" y="420" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cf" value="CDN (CloudFront)&#xa;edge cache" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudfront;" vertex="1" parent="1">
+          <mxGeometry x="60" y="600" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="iam" value="IAM&#xa;who can do what" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;" vertex="1" parent="1">
+          <mxGeometry x="260" y="600" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cfn" value="IaC (CloudFormation)&#xa;infra as code" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudformation;" vertex="1" parent="1">
+          <mxGeometry x="460" y="600" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="model" value="Model (LLM)&#xa;predicts next token" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="100" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="token" value="Token&#xa;unit of text + billing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="210" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="embedding" value="Embedding&#xa;text as a vector" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="100" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="vdb" value="Vector DB&#xa;similarity search" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="230" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="rag" value="RAG&#xa;retrieve, then generate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="230" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="agent" value="Agent&#xa;LLM in a tool loop" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="350" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="tool" value="Tool use&#xa;model asks to call a function" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="460" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="mcp" value="MCP&#xa;open standard for tools" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="460" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="guard" value="Guardrail&#xa;filters input/output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="330" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="eval" value="Eval&#xa;test set + scores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="720" y="450" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; cloud = where it runs; AI = what it thinks. An AI app is both.&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt; 1. user hits CloudFront  2. compute uses an IAM role (no keys)  3. compute runs the agent&lt;br&gt;4. agent does RAG  5. vector DB similarity search  6. prompt sent to Bedrock model (billed in tokens)&lt;br&gt;7. model requests a tool; app executes it (MCP standardises tools)  8. slow work goes to SQS&lt;br&gt;Dashed = async/CI: S3 docs embedded offline; IaC provisions infra; evals run in CI.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; a Region is a geography; VPC lives in one Region; IAM and CloudFront are global.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; the model never runs tools itself; your code does, so validate args + least privilege.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; guardrails reduce risk, evals measure quality; you need both.&lt;br&gt;&lt;b&gt;Next level -&amp;gt;&lt;/b&gt; subnets/AZs, Bedrock Knowledge Bases, AgentCore, prompt caching." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;rounded=1;arcSize=4;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="580" width="700" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1. request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="cf" target="ec2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. role" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="iam" target="ec2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. runs agent" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;exitX=1;exitY=0.25;" edge="1" parent="1" source="ec2" target="agent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="390" y="205"/><mxPoint x="390" y="560"/><mxPoint x="960" y="560"/><mxPoint x="960" y="380"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="4. retrieve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="agent" target="rag">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="5. search" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="rag" target="vdb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. prompt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="agent" target="model">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1075" y="310"/><mxPoint x="940" y="310"/><mxPoint x="940" y="130"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="7. tool call" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="agent" target="tool">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="8. async job" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;dashed=1;" edge="1" parent="1" source="tool" target="sqs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1075" y="545"/><mxPoint x="560" y="545"/><mxPoint x="560" y="330"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="standardised by" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="tool" target="mcp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="measured in" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="model" target="token">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="stored in" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="embedding" target="vdb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" value="ingest docs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;dashed=1;" edge="1" parent="1" source="s3" target="embedding">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="480" y="70"/><mxPoint x="1295" y="70"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="serves" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="bedrock" target="model">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="680" y="450"/><mxPoint x="680" y="145"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="filters" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;" edge="1" parent="1" source="guard" target="token">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e15" value="CI tests" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;dashed=1;" edge="1" parent="1" source="eval" target="agent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="920" y="480"/><mxPoint x="920" y="395"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="provisions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;dashed=1;" edge="1" parent="1" source="cfn" target="vpc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
