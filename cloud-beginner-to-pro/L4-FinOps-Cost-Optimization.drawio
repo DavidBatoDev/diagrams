@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="L4 FinOps Cost Optimization">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="FinOps on AWS: Visibility -&gt; Optimization -&gt; Feedback Loop" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="15" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="LEVEL 4 - PRO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B85450;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="20" width="150" height="34" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="grpW" value="WORKLOADS (spend sources)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#F5F5F5;strokeColor=#666666;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="250" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2" value="EC2 / ECS&#xa;(tagged: team, env, app)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" vertex="1" parent="1">
+          <mxGeometry x="125" y="120" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lambda" value="Lambda&#xa;(pay per request)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" vertex="1" parent="1">
+          <mxGeometry x="125" y="245" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="S3 buckets" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.simple_storage_service;" vertex="1" parent="1">
+          <mxGeometry x="125" y="370" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="nat" value="NAT Gateway&#xa;($/hr + $/GB processed)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.vpc;" vertex="1" parent="1">
+          <mxGeometry x="125" y="495" width="60" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="grpV" value="VISIBILITY (Inform)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="80" width="430" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="cur" value="CUR 2.0 (Data Exports)&#xa;hourly, resource-level" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cost_and_usage_report;" vertex="1" parent="1">
+          <mxGeometry x="400" y="120" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="athena" value="Athena / QuickSight&#xa;(CUDOS dashboards)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.athena;" vertex="1" parent="1">
+          <mxGeometry x="640" y="120" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ce" value="Cost Explorer&#xa;(group by cost-alloc tag)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cost_explorer;" vertex="1" parent="1">
+          <mxGeometry x="400" y="290" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="budgets" value="Budgets + Cost Anomaly&#xa;Detection (ML)" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.budgets;" vertex="1" parent="1">
+          <mxGeometry x="640" y="290" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sns" value="SNS / Chatbot alert&#xa;to owning team" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;" vertex="1" parent="1">
+          <mxGeometry x="640" y="460" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="claude" value="AI cost analyst&#xa;Claude on Bedrock: summarizes&#xa;CUR/Athena results, drafts&#xa;rightsizing tickets (human approves)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="440" width="200" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="grpO" value="OPTIMIZE (levers)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#D5E8D4;strokeColor=#82B366;verticalAlign=top;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="80" width="540" height="420" as="geometry"/>
+        </mxCell>
+        <mxCell id="co" value="Compute Optimizer&#xa;rightsizing" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.compute_optimizer;" vertex="1" parent="1">
+          <mxGeometry x="870" y="120" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="grav" value="Graviton (arm64)&#xa;up to ~40% better price-perf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="120" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="sp" value="Savings Plans (1/3 yr)&#xa;Compute SP: EC2+Fargate+Lambda" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="120" width="165" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="spot" value="Spot (up to 90% off)&#xa;stateless, 2-min interruption" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="220" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="lc" value="S3 Lifecycle + Intelligent-Tiering&#xa;(watch min-duration fees)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="220" width="165" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="gwep" value="Gateway VPC endpoints (S3/DDB,&#xa;free) bypass NAT; keep traffic in-AZ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="320" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2z" value="Serverless scale-to-zero&#xa;(Lambda, Fargate tasks to 0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="420" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="iac" value="IaC PR (Terraform)&#xa;+ cost check in CI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="870" y="560" width="160" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="1. tag + meter" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="ec2" target="cur">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2. query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="cur" target="athena">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2b" value="2. explore" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="lambda" target="ce">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="3. thresholds" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="ce" target="budgets">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3b" value="3. alert (async)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="budgets" target="sns">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="4. analyze" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="athena" target="claude">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="590" y="230"/><mxPoint x="590" y="420"/><mxPoint x="460" y="420"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="5. pick levers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="athena" target="co">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6. change via PR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="claude" target="iac">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="460" y="585"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="7. deploy + re-measure" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;strokeColor=#B85450;" edge="1" parent="1" source="iac" target="nat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="950" y="670"/><mxPoint x="155" y="670"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="S3 data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s3" target="ce">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="panel" value="&lt;b&gt;What:&lt;/b&gt; FinOps = Inform -&gt; Optimize -&gt; Operate, owned by engineering + finance.&lt;br&gt;&lt;b&gt;1-3:&lt;/b&gt; Activate cost-allocation tags; CUR 2.0 to S3, query in Athena; Budgets + Anomaly Detection alert owners.&lt;br&gt;&lt;b&gt;4-5:&lt;/b&gt; Analyze top movers (AI summary optional) and pick levers: rightsize first, then Graviton/Spot, then commit with Savings Plans.&lt;br&gt;&lt;b&gt;6-7:&lt;/b&gt; Ship as IaC PRs, re-measure unit cost (cost per request/customer).&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; tags are not retroactive and must be activated in Billing.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; buy Savings Plans AFTER rightsizing or you commit to waste.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; NAT data processing and cross-AZ transfer are classic hidden costs.&lt;br&gt;&lt;b&gt;Next level -&gt;&lt;/b&gt; L5: multi-account Organizations, chargeback, unit economics at scale." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#FFFFFF;strokeColor=#333333;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="520" width="310" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" value="Solid = data/request flow | Dashed = async alert / CI path | Red dashed = feedback loop | Pink box = AI/Claude concept" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="840" width="900" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
