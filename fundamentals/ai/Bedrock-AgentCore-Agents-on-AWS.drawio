@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Bedrock AgentCore - Agents on AWS">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Running AI Agents on AWS: Amazon Bedrock AgentCore" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="760" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="ADVANCED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B85450;fontColor=#FFFFFF;strokeColor=none;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="27" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="user" value="User / App" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.users;" vertex="1" parent="1">
+          <mxGeometry x="80" y="190" width="70" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="identity" value="AgentCore Identity&#xa;inbound auth (IdP JWT / IAM)&#xa;outbound OAuth / API keys (token vault)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="30" y="370" width="230" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="runtime" value="AgentCore Runtime (serverless, session-isolated microVMs, long-running sessions)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF4FF;strokeColor=#147EBA;verticalAlign=top;fontStyle=1;fontSize=12;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="140" width="420" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="framework" value="Agent framework&#xa;(Strands, LangGraph, CrewAI...)&#xa;container or code package" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="320" y="200" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="claude" value="Claude on Amazon Bedrock&#xa;(Converse API, tool use)" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#01A88D;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.bedrock;" vertex="1" parent="1">
+          <mxGeometry x="590" y="200" width="60" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="session" value="Framework- and model-agnostic. Each session runs isolated;&#xa;state is not kept after session ends - persist via Memory." style="text;html=1;whiteSpace=wrap;fontSize=11;fontStyle=2;align=left;" vertex="1" parent="1">
+          <mxGeometry x="320" y="340" width="380" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="gateway" value="AgentCore Gateway&#xa;Lambda / OpenAPI / Smithy -&gt; MCP tools&#xa;semantic tool search" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="130" width="230" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="lambda" value="AWS Lambda" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="100" width="55" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="apis" value="REST APIs / SaaS&#xa;(OpenAPI spec)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="180" width="160" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="memory" value="AgentCore Memory&#xa;short-term events + long-term records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="250" width="230" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="codeint" value="Code Interpreter (sandboxed code exec)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="325" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser" value="Browser (managed headless browser)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="390" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="obs" value="AgentCore Observability (OpenTelemetry traces/spans -&gt; CloudWatch)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="475" width="420" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="compare" value="&lt;b&gt;AgentCore vs Bedrock Agents&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Bedrock Agents&lt;/b&gt;: fully managed, configuration-driven agent (instructions + action groups + Knowledge Bases + Guardrails); AWS runs the orchestration loop; fastest path, less control.&lt;br&gt;&lt;br&gt;&lt;b&gt;AgentCore&lt;/b&gt;: modular building blocks to host YOUR agent code in any framework with any model (Bedrock or not); you own the loop; services usable independently.&lt;br&gt;&lt;br&gt;Pick Agents for simple managed use cases; AgentCore for custom frameworks, MCP tools, long sessions, enterprise auth." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;align=left;verticalAlign=top;spacing=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="570" width="640" height="290" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel" value="&lt;b&gt;What it is:&lt;/b&gt; AgentCore = managed infra to run, connect and govern agents.&lt;br&gt;&lt;b&gt;1&lt;/b&gt; Client invokes the Runtime endpoint with JWT or SigV4.&lt;br&gt;&lt;b&gt;2&lt;/b&gt; Identity validates caller; fetches outbound tokens for tools.&lt;br&gt;&lt;b&gt;3&lt;/b&gt; Agent loop calls Claude on Bedrock with tool definitions.&lt;br&gt;&lt;b&gt;4-5&lt;/b&gt; Tool calls go via Gateway (MCP) to Lambda / APIs.&lt;br&gt;&lt;b&gt;6&lt;/b&gt; Memory stores turns; long-term extraction runs async.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; Runtime sessions are ephemeral - persist in Memory.&lt;br&gt;&lt;b&gt;Gotcha:&lt;/b&gt; least-privilege execution role + Bedrock model access per region.&lt;br&gt;&lt;b&gt;Interview:&lt;/b&gt; Gateway centralises tool auth so agents never hold raw secrets.&lt;br&gt;&lt;b&gt;Next -&amp;gt;&lt;/b&gt; Guardrails, Knowledge Bases, multi-agent patterns." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#232F3E;align=left;verticalAlign=top;spacing=12;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="710" y="570" width="650" height="290" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="1 invoke" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="user" target="runtime">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="2 auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;startArrow=block;fontSize=11;" edge="1" parent="1" source="runtime" target="identity">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="280" y="410"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="3 Converse" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="framework" target="claude">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="4 MCP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="runtime" target="gateway">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="750" y="167"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="5 invoke" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="gateway" target="lambda">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5b" value="5 HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="gateway" target="apis">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="6 memory" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=11;" edge="1" parent="1" source="runtime" target="memory">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="tool" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="runtime" target="codeint">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="tool" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=11;" edge="1" parent="1" source="runtime" target="browser">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="750" y="412"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="traces" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=11;" edge="1" parent="1" source="runtime" target="obs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
