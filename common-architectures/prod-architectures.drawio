@@ -363,7 +363,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;fontColor=#232F3E;fontSize=22;align=left;" value="&lt;b&gt;Cuekoo&lt;/b&gt; &amp;mdash; whiteboard version" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;fontColor=#232F3E;fontSize=22;align=left;" value="&lt;b&gt;Cuekoo&lt;/b&gt;: whiteboard version" vertex="1">
           <mxGeometry height="34" width="520" x="20" y="8" as="geometry" />
         </mxCell>
         <mxCell id="date" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;fontColor=#232F3E;fontSize=12;align=right;fontColor=#545B64;" value="Last updated: 2026-11-25" vertex="1">
@@ -495,16 +495,16 @@
             <mxPoint x="30" y="600" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n-cost" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&amp;#128176; &lt;b&gt;Cost:&lt;/b&gt; 2 small Graviton hosts + Cloudflare Tunnel&lt;br&gt;instead of ALB + NAT Gateway (~$57/mo saved),&lt;br&gt;~$28 of a $45/mo AWS cap" vertex="1">
+        <mxCell id="n-cost" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&lt;b&gt;Cost:&lt;/b&gt; 2 small Graviton hosts + Cloudflare Tunnel&lt;br&gt;instead of ALB + NAT Gateway (~$57/mo saved),&lt;br&gt;~$28 of a $45/mo AWS cap" vertex="1">
           <mxGeometry height="66" width="315" x="45" y="118" as="geometry" />
         </mxCell>
-        <mxCell id="n-sec" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&amp;#128274; &lt;b&gt;Security:&lt;/b&gt; no inbound ports, tunnel only&lt;br&gt;OIDC deploys, no keys &amp;middot; secrets in SSM&lt;br&gt;per-user KMS keys &amp;middot; write-only backups" vertex="1">
+        <mxCell id="n-sec" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&lt;b&gt;Security:&lt;/b&gt; no inbound ports, tunnel only&lt;br&gt;OIDC deploys, no keys &amp;middot; secrets in SSM&lt;br&gt;per-user KMS keys &amp;middot; write-only backups" vertex="1">
           <mxGeometry height="66" width="330" x="20" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="n-rel" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&amp;#9851;&amp;#65039; &lt;b&gt;Reliability:&lt;/b&gt; 1 copy per AZ, rolling deploy&lt;br&gt;with auto-rollback &amp;middot; nightly backups to S3&lt;br&gt;background jobs claim rows, run once" vertex="1">
+        <mxCell id="n-rel" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&lt;b&gt;Reliability:&lt;/b&gt; 1 copy per AZ, rolling deploy&lt;br&gt;with auto-rollback &amp;middot; nightly backups to S3&lt;br&gt;background jobs claim rows, run once" vertex="1">
           <mxGeometry height="66" width="330" x="20" y="462" as="geometry" />
         </mxCell>
-        <mxCell id="n-next" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&amp;#128200; &lt;b&gt;Next at 10&amp;times;:&lt;/b&gt; autoscale on&lt;br&gt;Fargate behind an ALB, agents&lt;br&gt;split into their own service" vertex="1">
+        <mxCell id="n-next" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;shadow=1;" value="&lt;b&gt;Next at 10&amp;times;:&lt;/b&gt; autoscale on&lt;br&gt;Fargate behind an ALB, agents&lt;br&gt;split into their own service" vertex="1">
           <mxGeometry height="64" width="205" x="752" y="362" as="geometry" />
         </mxCell>
       </root>
@@ -518,7 +518,7 @@
         <mxCell id="pk-v-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;" value="&lt;b style=&quot;font-size:18px&quot;&gt;Proyekto — production architecture&lt;/b&gt;" vertex="1">
           <mxGeometry height="26" width="700" x="20" y="12" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontColor=#5F6368;" value="Diagram 1 of 2 · Last updated: 2026-11-25 · solid = request flow (numbered), green = async jobs, dashed purple = CI/CD, dashed grey = planned, red S1&amp;ndash;S8 = security controls" vertex="1">
+        <mxCell id="pk-v-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontColor=#5F6368;" value="Diagram 1 of 2 · Last updated: 2026-12-04 · solid = request flow (numbered), green = async jobs, dashed purple = CI/CD, dashed grey = planned, red S1&amp;ndash;S8 = security controls" vertex="1">
           <mxGeometry height="18" width="1080" x="20" y="40" as="geometry" />
         </mxCell>
         <mxCell id="pk-v-3" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3C4043;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontStyle=1;fontColor=#3C4043;container=0;" value="Clients" vertex="1">
@@ -641,7 +641,7 @@
         <mxCell id="pk-e-42" edge="1" parent="1" source="pk-v-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.231;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-8" value="&lt;b&gt;2&lt;/b&gt; /api">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pk-e-43" edge="1" parent="1" source="pk-v-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.622;entryDx=0;entryDy=0;" target="pk-v-15" value="&lt;b&gt;3&lt;/b&gt; origin">
+        <mxCell id="pk-e-43" edge="1" parent="1" source="pk-v-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.622;entryDx=0;entryDy=0;" target="pk-v-15" value="&lt;b&gt;3&lt;/b&gt; origin via LB + Cloud Armor">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pk-e-44" edge="1" parent="1" source="pk-v-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.144;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-32" value="&lt;b&gt;4&lt;/b&gt; SQL · service role">
@@ -717,7 +717,7 @@
         <mxCell id="pk-v-61" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;" value="&lt;b&gt;DB&lt;/b&gt;: migrations via Supabase MCP apply_migration&lt;br&gt;(no db push to prod) · &lt;b&gt;mobile&lt;/b&gt;: tag → signed&lt;br&gt;APK/AAB + TestFlight; OTA bundles → R2" vertex="1">
           <mxGeometry height="54" width="300" x="790" y="718" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=9;fontColor=#4A148C;" value="Terraform (applied by hand, local state): Cloudflare DNS, cache/transform/config rules, apex redirect · Supabase settings · &lt;i&gt;(planned)&lt;/i&gt; LB + Cloud Armor stack. Manual QA workflow runs a billing fixture against prod." vertex="1">
+        <mxCell id="pk-v-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=9;fontColor=#4A148C;" value="Terraform (applied by hand, local state): Cloudflare DNS, cache/transform/config rules, apex redirect · Supabase settings · GCP load balancer + Cloud Armor. Manual QA workflow runs a billing fixture against prod." vertex="1">
           <mxGeometry height="36" width="1000" x="90" y="786" as="geometry" />
         </mxCell>
         <mxCell id="pk-e-63" edge="1" parent="1" source="pk-v-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#7B1FA2;strokeWidth=1.2;fontSize=9;fontColor=#7B1FA2;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;dashed=1;dashPattern=6 4;exitX=0.32;exitY=0;exitDx=0;exitDy=0;entryX=0.04;entryY=1;entryDx=0;entryDy=0;" target="pk-v-6" value="wrangler deploy">
@@ -726,13 +726,13 @@
         <mxCell id="pk-e-64" edge="1" parent="1" source="pk-v-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#7B1FA2;strokeWidth=1.2;fontSize=9;fontColor=#7B1FA2;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;dashed=1;dashPattern=6 4;exitX=0.27;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="pk-v-26" value="docker push">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=10;strokeColor=#DADCE0;fillColor=#FFFFFF;spacing=10;rounded=1;arcSize=2;" value="&lt;b style=&quot;font-size:12px&quot;&gt;How it works&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;What:&lt;/b&gt; managed delivery platform — clients fund work, vetted consultants lead, talent executes, with an AI roadmap assistant. Pre-launch beta, team of 2–3.&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt; 1 SPA from Workers assets. 2–3 API calls go through the Cloudflare proxy to Cloud Run. 4–5 Postgres + Redis. 6–8 browser calls the agent directly; the agent calls the LLM and commits through the API as the user. 9–10 backend publishes; Durable Objects fan out over WebSocket. A1–A3 crons and the queued, isolated PDF check.&lt;br&gt;&lt;br&gt;&lt;b&gt;Security:&lt;/b&gt; Supabase JWT (local verify) or guest header; MCP via PAT / OAuth 2.1. Authz in the service layer, RLS as defense-in-depth. Secrets in Secret Manager / wrangler secrets. TLS on every hop; at-rest encryption is the providers’ default. API refuses traffic that skipped Cloudflare (403). Per-service SAs, keyless CI.&lt;br&gt;&lt;br&gt;&lt;b&gt;Reliability:&lt;/b&gt; regional Cloud Run, scale-to-zero + CPU boost, health checks after deploy; a failed boot leaves the old revision serving. Cron runs are idempotent (unique index). DB on Supabase Free plan: no PITR, so manual pg_dump backups.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cost/scale:&lt;/b&gt; under $50/month, all on-demand: min instances 0; backend ≤20, agent ≤3, worker ≤3. Cloudflare proxy + rules on the Free plan; R2 for files (no egress fees). Scale path: Cloud Armor → paid DB tier with PITR + alerts → warm instance, read replica, queued agent runs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Observability:&lt;/b&gt; Cloud Logging, OpenTelemetry → Cloud Trace (backend), agent run traces in Redis, benchmark + canary scripts. No alert policies in the repo." vertex="1">
+        <mxCell id="pk-v-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=10;strokeColor=#DADCE0;fillColor=#FFFFFF;spacing=10;rounded=1;arcSize=2;" value="&lt;b style=&quot;font-size:12px&quot;&gt;How it works&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;What:&lt;/b&gt; managed delivery platform — clients fund work, vetted consultants lead, talent executes, with an AI roadmap assistant. Pre-launch beta, team of 2–3.&lt;br&gt;&lt;br&gt;&lt;b&gt;Flow:&lt;/b&gt; 1 SPA from Workers assets. 2–3 API calls go through the Cloudflare proxy and the Cloud Armor load balancer to Cloud Run. 4–5 Postgres + Redis. 6–8 browser calls the agent directly; the agent calls the LLM and commits through the API as the user. 9–10 backend publishes; Durable Objects fan out over WebSocket. A1–A3 crons and the queued, isolated PDF check.&lt;br&gt;&lt;br&gt;&lt;b&gt;Security:&lt;/b&gt; Supabase JWT (local verify) or guest header; MCP via PAT / OAuth 2.1. Authz in the service layer, RLS as defense-in-depth. Secrets in Secret Manager / wrangler secrets. TLS on every hop; at-rest encryption is the providers’ default. Cloud Armor admits only Cloudflare IPs, throttles per client and runs OWASP rules; the API refuses traffic that skipped Cloudflare (403). Per-service SAs, keyless CI.&lt;br&gt;&lt;br&gt;&lt;b&gt;Reliability:&lt;/b&gt; regional Cloud Run, scale-to-zero + CPU boost, health checks after deploy; a failed boot leaves the old revision serving. Cron runs are idempotent (unique index). DB on Supabase Free plan: no PITR, so manual pg_dump backups.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cost/scale:&lt;/b&gt; all on-demand: min instances 0; backend ≤20, agent ≤3, worker ≤3. Cloudflare proxy + rules on the Free plan; R2 for files (no egress fees). Scale path: paid DB tier with PITR + alerts → warm instance, read replica, queued agent runs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Observability:&lt;/b&gt; Cloud Logging, OpenTelemetry → Cloud Trace (backend), agent run traces in Redis, benchmark + canary scripts. No alert policies in the repo." vertex="1">
           <mxGeometry height="600" width="285" x="1120" y="70" as="geometry" />
         </mxCell>
         <mxCell id="pk-v-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;" value="&lt;b style=&quot;font-size:16px&quot;&gt;Diagram 2 — API trust boundaries and identities&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="900" x="20" y="880" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontColor=#5F6368;" value="What stands between the internet and the data, layer by layer · red dashed = trust boundary · grey dashed = planned (Phase C, temporary)" vertex="1">
+        <mxCell id="pk-v-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontColor=#5F6368;" value="What stands between the internet and the data, layer by layer · red dashed = trust boundary · grey dashed = planned" vertex="1">
           <mxGeometry height="18" width="1080" x="20" y="906" as="geometry" />
         </mxCell>
         <mxCell id="pk-v-68" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C5221F;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontStyle=1;fontColor=#C5221F;container=0;dashed=1;dashPattern=8 4;strokeWidth=2;fontSize=11;" value="Public internet" vertex="1">
@@ -759,22 +759,22 @@
         <mxCell id="pk-v-75" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFF4EA;strokeColor=#F38020;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;" value="Same-zone subrequests (realtime → /api/realtime/authorize) still get the header" vertex="1">
           <mxGeometry height="44" width="190" x="188" y="1180" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-76" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9AA0A6;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontStyle=1;fontColor=#9AA0A6;container=0;dashed=1;dashPattern=8 4;strokeWidth=2;fontSize=11;fontColor=#5F6368;" value="(planned) LB + Cloud Armor" vertex="1">
+        <mxCell id="pk-v-76" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontStyle=1;fontColor=#4285F4;container=0;strokeWidth=2;fontSize=11;fontColor=#1A73E8;" value="LB + Cloud Armor" vertex="1">
           <mxGeometry height="330" width="190" x="405" y="940" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-77" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9AA0A6;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=40;spacingRight=4;dashed=1;dashPattern=6 4;fontColor=#5F6368;" value="&lt;i&gt;External ALB&lt;/i&gt;&lt;br&gt;443 only · TLS 1.2+&lt;br&gt;Certificate Manager" vertex="1">
+        <mxCell id="pk-v-77" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=40;spacingRight=4;fontColor=#202124;" value="&lt;i&gt;External ALB&lt;/i&gt;&lt;br&gt;443 only · TLS 1.2+&lt;br&gt;Certificate Manager" vertex="1">
           <mxGeometry height="50" width="170" x="415" y="985" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-78" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;fillColor=#9AA0A6;shape=mxgraph.gcp2.cloud_load_balancing;opacity=60;" value="" vertex="1">
+        <mxCell id="pk-v-78" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;fillColor=#4285F4;shape=mxgraph.gcp2.cloud_load_balancing;" value="" vertex="1">
           <mxGeometry height="26" width="26" x="421" y="997" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-79" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9AA0A6;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=40;spacingRight=4;dashed=1;dashPattern=6 4;fontColor=#5F6368;" value="&lt;i&gt;Cloud Armor&lt;/i&gt;: deny bad header ·&lt;br&gt;Cloudflare IPs only ·&lt;br&gt;1200/min per client ·&lt;br&gt;OWASP rules (preview)" vertex="1">
+        <mxCell id="pk-v-79" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=40;spacingRight=4;fontColor=#202124;" value="&lt;i&gt;Cloud Armor&lt;/i&gt;: deny bad header ·&lt;br&gt;Cloudflare IPs only ·&lt;br&gt;1200/min per client ·&lt;br&gt;OWASP rules" vertex="1">
           <mxGeometry height="70" width="170" x="415" y="1050" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-80" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;fillColor=#9AA0A6;shape=mxgraph.gcp2.cloud_armor;opacity=60;" value="" vertex="1">
+        <mxCell id="pk-v-80" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;fillColor=#4285F4;shape=mxgraph.gcp2.cloud_armor;" value="" vertex="1">
           <mxGeometry height="26" width="26" x="421" y="1072" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-81" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9AA0A6;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;dashed=1;dashPattern=6 4;fontColor=#5F6368;" value="&lt;i&gt;Serverless NEG → Cloud Run&lt;br&gt;ingress = LB only&lt;/i&gt;&lt;br&gt;est. ~$33/month while up" vertex="1">
+        <mxCell id="pk-v-81" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=1.2;fontSize=10;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;fontColor=#202124;" value="&lt;i&gt;Serverless NEG → Cloud Run&lt;br&gt;ingress = LB only&lt;/i&gt;" vertex="1">
           <mxGeometry height="50" width="170" x="415" y="1135" as="geometry" />
         </mxCell>
         <mxCell id="pk-v-82" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C5221F;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontStyle=1;fontColor=#C5221F;container=0;dashed=1;dashPattern=8 4;strokeWidth=2;fontSize=11;" value="GCP · Cloud Run proyekto-backend" vertex="1">
@@ -824,17 +824,11 @@
         <mxCell id="pk-e-95" edge="1" parent="1" source="pk-v-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.2;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pk-v-74" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pk-e-96" edge="1" parent="1" source="pk-v-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-83" value="live: Cloud Run domain mapping">
+        <mxCell id="pk-e-96" edge="1" parent="1" source="pk-v-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.5;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-83" value="">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="398" y="1126" />
-              <mxPoint x="398" y="1282" />
-              <mxPoint x="604" y="1282" />
-              <mxPoint x="604" y="998" />
-            </Array>
-          </mxGeometry>
+            </mxGeometry>
         </mxCell>
-        <mxCell id="pk-e-97" edge="1" parent="1" source="pk-v-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#9AA0A6;strokeWidth=1.2;fontSize=9;fontColor=#9AA0A6;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;dashed=1;dashPattern=6 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-77" value="planned">
+        <mxCell id="pk-e-97" edge="1" parent="1" source="pk-v-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.2;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pk-v-77" value="HTTPS">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pk-e-98" edge="1" parent="1" source="pk-v-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;jumpStyle=arc;jumpSize=8;strokeColor=#202124;strokeWidth=1.2;fontSize=9;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pk-v-84" value="">
@@ -890,7 +884,7 @@
         <mxCell id="pk-v-113" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=9;fontColor=#5F6368;" value="&lt;i&gt;Edge rollback: infra/scripts/edge-rollback.sh restores the pre-2026-11-23 state in the only safe order (backend first, then DNS, then LB).&lt;/i&gt;" vertex="1">
           <mxGeometry height="30" width="740" x="32" y="1423" as="geometry" />
         </mxCell>
-        <mxCell id="pk-v-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=10;strokeColor=#DADCE0;fillColor=#FFFFFF;spacing=10;rounded=1;arcSize=2;" value="&lt;b style=&quot;font-size:12px&quot;&gt;Why it is layered&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Constraint:&lt;/b&gt; the API must stay public: browsers, the mobile app, the agent, Cloud Scheduler, MCP clients and payment webhooks all call it. So the protection is layered rather than walled off.&lt;br&gt;&lt;br&gt;&lt;b&gt;Edge:&lt;/b&gt; Cloudflare hides the origin and injects a shared secret header; the backend rejects anything without it (enforce mode, live 2026-11-23).&lt;br&gt;&lt;br&gt;&lt;b&gt;App:&lt;/b&gt; the rate limiter runs after auth, so users behind shared egress (agent, Anthropic IPs) get their own buckets instead of one IP bucket.&lt;br&gt;&lt;br&gt;&lt;b&gt;Data:&lt;/b&gt; the backend authorizes every call in code with the service role; RLS still blocks direct anon reads.&lt;br&gt;&lt;br&gt;&lt;b&gt;Blast radius:&lt;/b&gt; untrusted PDFs are parsed in a separate service with its own SA, 5 secrets and a private-bucket-only R2 token.&lt;br&gt;&lt;br&gt;&lt;b&gt;Next (planned, first paid item):&lt;/b&gt; ALB + Cloud Armor in front of Cloud Run for edge throttling and OWASP rules (~$33/month). Free layers went in first to stay under $50/month." vertex="1">
+        <mxCell id="pk-v-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=10;fontSize=10;strokeColor=#DADCE0;fillColor=#FFFFFF;spacing=10;rounded=1;arcSize=2;" value="&lt;b style=&quot;font-size:12px&quot;&gt;Why it is layered&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Constraint:&lt;/b&gt; the API must stay public: browsers, the mobile app, the agent, Cloud Scheduler, MCP clients and payment webhooks all call it. So the protection is layered rather than walled off.&lt;br&gt;&lt;br&gt;&lt;b&gt;Edge:&lt;/b&gt; Cloudflare hides the origin and injects a shared secret header; the backend rejects anything without it (enforce mode, live 2026-11-23).&lt;br&gt;&lt;br&gt;&lt;b&gt;App:&lt;/b&gt; the rate limiter runs after auth, so users behind shared egress (agent, Anthropic IPs) get their own buckets instead of one IP bucket.&lt;br&gt;&lt;br&gt;&lt;b&gt;Data:&lt;/b&gt; the backend authorizes every call in code with the service role; RLS still blocks direct anon reads.&lt;br&gt;&lt;br&gt;&lt;b&gt;Blast radius:&lt;/b&gt; untrusted PDFs are parsed in a separate service with its own SA, 5 secrets and a private-bucket-only R2 token.&lt;br&gt;&lt;br&gt;&lt;b&gt;Edge, layer two:&lt;/b&gt; an external ALB with Cloud Armor sits in front of Cloud Run. It admits only Cloudflare's IP ranges, re-checks the origin header, throttles per client and runs OWASP rules, and Cloud Run ingress accepts only the load balancer." vertex="1">
           <mxGeometry height="520" width="285" x="1120" y="940" as="geometry" />
         </mxCell>
         <mxCell id="pk-sec-S1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S1" vertex="1">
@@ -917,7 +911,7 @@
         <mxCell id="pk-sec-S8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S8" vertex="1">
           <mxGeometry height="24" width="24" x="744" y="707" as="geometry" />
         </mxCell>
-        <mxCell id="pk-sec-key" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#FDECEA;strokeColor=#C62828;strokeWidth=2;fontColor=#202124;fontSize=10;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;" value="&lt;b&gt;&lt;font color=&quot;#C62828&quot;&gt;&amp;#128274; Security controls on this diagram&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;S1&lt;/b&gt; Edge: proxied DNS hides the origin; Cloudflare adds the secret X-Origin-Verify header&lt;br&gt;&lt;b&gt;S2&lt;/b&gt; API: origin lock (403) &amp;rarr; Supabase JWT &amp;rarr; rate limit &amp;rarr; role ladder&lt;br&gt;&lt;b&gt;S3&lt;/b&gt; Agent: called with the user&#39;s JWT; commits through the API as that user&lt;br&gt;&lt;b&gt;S4&lt;/b&gt; Realtime: Worker verifies the JWT; backend authorizes each room&lt;br&gt;&lt;b&gt;S5&lt;/b&gt; R2: private bucket, presigned reads only&lt;br&gt;&lt;b&gt;S6&lt;/b&gt; Postgres: backend is the only writer; RLS as backstop&lt;br&gt;&lt;b&gt;S7&lt;/b&gt; PDF worker: own SA, 5 secrets, invoked only by Cloud Tasks (OIDC)&lt;br&gt;&lt;b&gt;S8&lt;/b&gt; CI: keyless WIF (GitHub OIDC); secrets in Secret Manager&lt;br&gt;&lt;i&gt;Layer by layer: Diagram 2 below.&lt;/i&gt;" vertex="1">
+        <mxCell id="pk-sec-key" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#FDECEA;strokeColor=#C62828;strokeWidth=2;fontColor=#202124;fontSize=10;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;" value="&lt;b&gt;&lt;font color=&quot;#C62828&quot;&gt;Security controls on this diagram&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;S1&lt;/b&gt; Edge: proxied DNS hides the origin; Cloudflare adds the secret X-Origin-Verify header; Cloud Armor admits only Cloudflare, throttles and runs OWASP rules&lt;br&gt;&lt;b&gt;S2&lt;/b&gt; API: origin lock (403) &amp;rarr; Supabase JWT &amp;rarr; rate limit &amp;rarr; role ladder&lt;br&gt;&lt;b&gt;S3&lt;/b&gt; Agent: called with the user's JWT; commits through the API as that user&lt;br&gt;&lt;b&gt;S4&lt;/b&gt; Realtime: Worker verifies the JWT; backend authorizes each room&lt;br&gt;&lt;b&gt;S5&lt;/b&gt; R2: private bucket, presigned reads only&lt;br&gt;&lt;b&gt;S6&lt;/b&gt; Postgres: backend is the only writer; RLS as backstop&lt;br&gt;&lt;b&gt;S7&lt;/b&gt; PDF worker: own SA, 5 secrets, invoked only by Cloud Tasks (OIDC)&lt;br&gt;&lt;b&gt;S8&lt;/b&gt; CI: keyless WIF (GitHub OIDC); secrets in Secret Manager&lt;br&gt;&lt;i&gt;Layer by layer: Diagram 2 below.&lt;/i&gt;" vertex="1">
           <mxGeometry height="220" width="285" x="1120" y="685" as="geometry" />
         </mxCell>
       </root>
@@ -928,10 +922,10 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="pks-v1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size:20px&quot;&gt;Proyekto — whiteboard version&lt;/b&gt;" vertex="1">
+        <mxCell id="pks-v1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size:20px&quot;&gt;Proyekto: whiteboard version&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="600" x="20" y="8" as="geometry" />
         </mxCell>
-        <mxCell id="pks-v2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#5F6368;" value="Last updated: 2026-11-25 · numbered arrows = request flow · red S1&amp;ndash;S5 = security layers · full detail on the &quot;Proyekto&quot; page" vertex="1">
+        <mxCell id="pks-v2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#5F6368;" value="Last updated: 2026-12-04 · numbered arrows = request flow · red S1&amp;ndash;S6 = security layers · full detail on the &quot;Proyekto&quot; page" vertex="1">
           <mxGeometry height="20" width="700" x="20" y="38" as="geometry" />
         </mxCell>
         <mxCell id="pks-v3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3C4043;strokeWidth=2;fontSize=13;" value="" vertex="1">
@@ -956,10 +950,10 @@
           <mxGeometry height="420" width="215" x="380" y="75" as="geometry" />
         </mxCell>
         <mxCell id="pks-v10" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=2;fontSize=13;" value="&lt;b&gt;Cloud Run&lt;/b&gt;&lt;br&gt;NestJS API&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;403 without the header&lt;/font&gt;" vertex="1">
-          <mxGeometry height="70" width="175" x="400" y="110" as="geometry" />
+          <mxGeometry height="70" width="175" x="400" y="200" as="geometry" />
         </mxCell>
         <mxCell id="pks-v11" parent="1" style="sketch=0;html=1;aspect=fixed;strokeColor=none;fillColor=#4285F4;shape=mxgraph.gcp2.cloud_run;" value="" vertex="1">
-          <mxGeometry height="22" width="22" x="406" y="116" as="geometry" />
+          <mxGeometry height="22" width="22" x="406" y="206" as="geometry" />
         </mxCell>
         <mxCell id="pks-v12" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=2;fontSize=13;" value="&lt;b&gt;Cloud Run&lt;/b&gt;&lt;br&gt;AI agent (Python)" vertex="1">
           <mxGeometry height="70" width="175" x="400" y="415" as="geometry" />
@@ -988,7 +982,7 @@
         <mxCell id="pks-e20" edge="1" parent="1" source="pks-v3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.19;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v6" value="1 HTTPS">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pks-e21" edge="1" parent="1" source="pks-v6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v10" value="2 HTTPS">
+        <mxCell id="pks-e21" edge="1" parent="1" source="pks-v6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" target="pks-lb" value="2 HTTPS">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pks-e22" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v15" value="3 SQL">
@@ -1007,24 +1001,16 @@
         <mxCell id="pks-e25" edge="1" parent="1" source="pks-v12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="pks-v10" value="6 commit as the user">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pks-e26" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v7" value="7 publish">
+        <mxCell id="pks-e26" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0;exitY=0.714;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v7" value="7 publish">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="362" y="166" />
-              <mxPoint x="362" y="250" />
-            </Array>
-          </mxGeometry>
+            </mxGeometry>
         </mxCell>
         <mxCell id="pks-e27" edge="1" parent="1" source="pks-v7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.88;entryDx=0;entryDy=0;" target="pks-v3" value="8 WSS">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pks-e28" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5F6368;strokeWidth=2;fontSize=12;fontColor=#5F6368;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v16" value="cache">
+        <mxCell id="pks-e28" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5F6368;strokeWidth=2;fontSize=12;fontColor=#5F6368;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.786;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v16" value="cache">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="608" y="170" />
-              <mxPoint x="608" y="255" />
-            </Array>
-          </mxGeometry>
+            </mxGeometry>
         </mxCell>
         <mxCell id="pks-e29" edge="1" parent="1" source="pks-v10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5F6368;strokeWidth=2;fontSize=12;fontColor=#5F6368;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pks-v18" value="notify">
           <mxGeometry relative="1" as="geometry">
@@ -1036,16 +1022,16 @@
         <mxCell id="pks-e30" edge="1" parent="1" source="pks-v7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#5F6368;strokeWidth=2;fontSize=12;fontColor=#5F6368;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pks-v8" value="upload">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pks-v31" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="&amp;#128274; &lt;b&gt;Security&lt;/b&gt; (red S1&amp;ndash;S5)&lt;br&gt;Origin only reachable through Cloudflare&lt;br&gt;Least privilege per service · no stored keys" vertex="1">
+        <mxCell id="pks-v31" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="&lt;b&gt;Security&lt;/b&gt; (red S1&amp;ndash;S6)&lt;br&gt;Cloudflare &amp;rarr; Cloud Armor &amp;rarr; API&lt;br&gt;Least privilege · no stored keys" vertex="1">
           <mxGeometry height="58" width="230" x="20" y="505" as="geometry" />
         </mxCell>
-        <mxCell id="pks-v32" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="💰 &lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;Scale-to-zero Cloud Run + free CF proxy:&lt;br&gt;under $50/mo in beta; price = cold starts" vertex="1">
+        <mxCell id="pks-v32" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="&lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;Scale-to-zero Cloud Run behind one LB&lt;br&gt;Trade-off: cold starts" vertex="1">
           <mxGeometry height="58" width="230" x="265" y="505" as="geometry" />
         </mxCell>
-        <mxCell id="pks-v33" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Regional Cloud Run, health-checked deploys&lt;br&gt;Manual pg_dump backups · idempotent crons" vertex="1">
+        <mxCell id="pks-v33" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Regional Cloud Run, health-checked deploys&lt;br&gt;Manual pg_dump backups · idempotent crons" vertex="1">
           <mxGeometry height="58" width="250" x="510" y="505" as="geometry" />
         </mxCell>
-        <mxCell id="pks-v34" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;ALB + Cloud Armor (in Terraform),&lt;br&gt;then paid DB with PITR" vertex="1">
+        <mxCell id="pks-v34" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#FFF8C5;strokeColor=#D4B106;fontSize=11;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Paid DB with PITR + read replica,&lt;br&gt;one warm API instance" vertex="1">
           <mxGeometry height="58" width="210" x="775" y="505" as="geometry" />
         </mxCell>
         <mxCell id="pks-ci" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;dashed=1;dashPattern=8 4;strokeColor=#7B1FA2;strokeWidth=2;fontSize=12;fontColor=#7B1FA2;labelBackgroundColor=#FFFFFF;" value="&lt;b&gt;CI/CD&lt;/b&gt;: GitHub → Actions (OIDC, keyless) → Artifact Registry → Cloud Run · wrangler → Cloudflare">
@@ -1055,25 +1041,34 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="pks-tb" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#C62828;strokeWidth=2;dashed=1;dashPattern=4 3;" value="" vertex="1">
-          <mxGeometry height="86" width="191" x="392" y="102" as="geometry" />
+          <mxGeometry height="86" width="191" x="392" y="192" as="geometry" />
         </mxCell>
         <mxCell id="pks-sec-S1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S1" vertex="1">
           <mxGeometry height="24" width="24" x="313" y="98" as="geometry" />
         </mxCell>
-        <mxCell id="pks-sec-S2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S2" vertex="1">
-          <mxGeometry height="24" width="24" x="563" y="98" as="geometry" />
+        <mxCell id="pks-sec-S2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S3" vertex="1">
+          <mxGeometry height="24" width="24" x="563" y="188" as="geometry" />
         </mxCell>
-        <mxCell id="pks-sec-S3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S3" vertex="1">
+        <mxCell id="pks-sec-S3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S4" vertex="1">
           <mxGeometry height="24" width="24" x="758" y="94" as="geometry" />
         </mxCell>
-        <mxCell id="pks-sec-S4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S4" vertex="1">
+        <mxCell id="pks-sec-S4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S5" vertex="1">
           <mxGeometry height="24" width="24" x="563" y="403" as="geometry" />
         </mxCell>
-        <mxCell id="pks-sec-S5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S5" vertex="1">
+        <mxCell id="pks-sec-S5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S6" vertex="1">
           <mxGeometry height="24" width="24" x="20" y="579" as="geometry" />
         </mxCell>
-        <mxCell id="pks-sec-panel" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#FDECEA;strokeColor=#C62828;strokeWidth=2;fontColor=#202124;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;" value="&lt;b&gt;&lt;font color=&quot;#C62828&quot;&gt;&amp;#128274; Security layers&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;S1&lt;/b&gt; Cloudflare hides the origin and adds a secret header&lt;br&gt;&lt;b&gt;S2&lt;/b&gt; API: 403 without it, then JWT, rate limit, per-project roles&lt;br&gt;&lt;b&gt;S3&lt;/b&gt; RLS as a backstop; the API is the only writer&lt;br&gt;&lt;b&gt;S4&lt;/b&gt; Agent uses the user&#39;s JWT and commits as them&lt;br&gt;&lt;b&gt;S5&lt;/b&gt; Keyless OIDC deploys; secrets in Secret Manager" vertex="1">
-          <mxGeometry height="205" width="182" x="805" y="75" as="geometry" />
+        <mxCell id="pks-lb" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4285F4;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Load Balancer + Cloud Armor&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;Cloudflare-only · WAF · throttle&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="175" x="400" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pks-sec-S2new" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#C62828;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontStyle=1;fontSize=10;" value="S2" vertex="1">
+          <mxGeometry height="24" width="24" x="563" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="pks-e-lb" edge="1" parent="1" source="pks-lb" target="pks-tb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#202124;strokeWidth=2;fontSize=12;fontColor=#202124;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pks-sec-panel" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#FDECEA;strokeColor=#C62828;strokeWidth=2;fontColor=#202124;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;" value="&lt;b&gt;&lt;font color=&quot;#C62828&quot;&gt;Security layers&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;S1&lt;/b&gt; Cloudflare hides the origin and adds a secret header&lt;br&gt;&lt;b&gt;S2&lt;/b&gt; Cloud Armor: Cloudflare IPs only, origin secret, OWASP WAF, per-client throttle&lt;br&gt;&lt;b&gt;S3&lt;/b&gt; API: JWT, rate limit, per-project roles&lt;br&gt;&lt;b&gt;S4&lt;/b&gt; RLS as a backstop; the API is the only writer&lt;br&gt;&lt;b&gt;S5&lt;/b&gt; Agent uses the user's JWT and commits as them&lt;br&gt;&lt;b&gt;S6&lt;/b&gt; Keyless OIDC deploys; secrets in Secret Manager" vertex="1">
+          <mxGeometry height="210" width="182" x="805" y="75" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
@@ -1388,7 +1383,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="gs-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#232F3E;" value="&lt;b style=&quot;font-size:22px&quot;&gt;Getcko — whiteboard version&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#545B64&quot;&gt;Last updated: 2026-11-25 · simplified from the Getcko page&lt;/span&gt;" vertex="1">
+        <mxCell id="gs-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#232F3E;" value="&lt;b style=&quot;font-size:22px&quot;&gt;Getcko: whiteboard version&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#545B64&quot;&gt;Last updated: 2026-11-25 · simplified from the Getcko page&lt;/span&gt;" vertex="1">
           <mxGeometry height="55" width="560" x="20" y="10" as="geometry" />
         </mxCell>
         <mxCell id="gs-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#232F3E;strokeWidth=2;fontSize=14;fontColor=#232F3E;verticalAlign=top;spacingTop=40;" value="&lt;b&gt;AWS · us-west-2 · single AZ&lt;/b&gt;" vertex="1">
@@ -1466,16 +1461,16 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="gs-21" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="🔒 &lt;b&gt;Security&lt;/b&gt;&lt;br&gt;No SSH (SSM only) · secrets in SSM&lt;br&gt;OIDC deploys, no stored keys&lt;br&gt;Tenant RLS · 5432 = auth roles + TLS" vertex="1">
+        <mxCell id="gs-21" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Security&lt;/b&gt;&lt;br&gt;No SSH (SSM only) · secrets in SSM&lt;br&gt;OIDC deploys, no stored keys&lt;br&gt;Tenant RLS · 5432 = auth roles + TLS" vertex="1">
           <mxGeometry height="82" width="245" x="20" y="470" as="geometry" />
         </mxCell>
-        <mxCell id="gs-22" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="💰 &lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;One t4g.small runs proxy, API, worker + DB&lt;br&gt;No ALB/NAT/RDS → $30/mo budget&lt;br&gt;Trade-off: single point of failure" vertex="1">
+        <mxCell id="gs-22" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;One t4g.small runs proxy, API, worker + DB&lt;br&gt;No ALB/NAT/RDS → $30/mo budget&lt;br&gt;Trade-off: single point of failure" vertex="1">
           <mxGeometry height="78" width="285" x="420" y="108" as="geometry" />
         </mxCell>
-        <mxCell id="gs-23" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Postgres → Multi-AZ RDS + PITR&lt;br&gt;then API + workers on ECS, 2 AZs" vertex="1">
+        <mxCell id="gs-23" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Postgres → Multi-AZ RDS + PITR&lt;br&gt;then API + workers on ECS, 2 AZs" vertex="1">
           <mxGeometry height="70" width="215" x="915" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="gs-24" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Auto-recover/reboot alarms · restarts&lt;br&gt;Nightly pg_dump → versioned S3&lt;br&gt;Usage reserved before LLM calls" vertex="1">
+        <mxCell id="gs-24" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#FFF4C2;strokeColor=#D6B656;fontColor=#232F3E;fontSize=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Auto-recover/reboot alarms · restarts&lt;br&gt;Nightly pg_dump → versioned S3&lt;br&gt;Usage reserved before LLM calls" vertex="1">
           <mxGeometry height="82" width="215" x="915" y="440" as="geometry" />
         </mxCell>
       </root>
@@ -1770,7 +1765,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ds-title" value="&lt;b style=&quot;font-size:20px&quot;&gt;DEVCON+ — whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="ds-title" value="&lt;b style=&quot;font-size:20px&quot;&gt;DEVCON+: whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="20" y="8" width="600" height="30" as="geometry" />
         </mxCell>
         <mxCell id="ds-sub" value="Last updated: 2026-11-25 · event sign-up, QR check-in and Points+ for DEVCON Philippines · black = request path (1–7), dashed = deploy" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#5F6368;" vertex="1" parent="1">
@@ -1855,16 +1850,16 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="ds-n-cost" value="💰 &lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;1 t3.small, no ALB / NAT / RDS&lt;br&gt;AWS &amp;lt; $20/mo · trade-off: no HA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="ds-n-cost" value="&lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;1 t3.small, no ALB / NAT / RDS&lt;br&gt;AWS &amp;lt; $20/mo · trade-off: no HA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="350" y="90" width="215" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="ds-n-sec" value="🔒 &lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Firebase token + role check in API&lt;br&gt;OIDC deploys, no keys · secrets off git" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="ds-n-sec" value="&lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Firebase token + role check in API&lt;br&gt;OIDC deploys, no keys · secrets off git" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="105" y="440" width="235" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="ds-n-10x" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;ALB + Auto Scaling group&lt;br&gt;across 2 AZs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="ds-n-10x" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;ALB + Auto Scaling group&lt;br&gt;across 2 AZs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="470" y="445" width="200" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="ds-n-rel" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;single AZ · Supabase PITR&lt;br&gt;health-checked deploys · idempotent check-in" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="ds-n-rel" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;single AZ · Supabase PITR&lt;br&gt;health-checked deploys · idempotent check-in" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="445" width="250" height="66" as="geometry" />
         </mxCell>
       </root>
@@ -1920,7 +1915,7 @@
         <mxCell id="db-15" value="&lt;b&gt;DynamoDB debbie-ratelimit&lt;/b&gt;&lt;br&gt;per-IP / min counters · TTL&lt;br&gt;IP hashed · on-demand" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;html=1;fontSize=9;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;verticalLabelPosition=bottom;verticalAlign=top;align=center;" vertex="1" parent="1">
           <mxGeometry x="520" y="360" width="48" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="db-16" value="&lt;b&gt;DynamoDB debbie-feedback&lt;/b&gt;&lt;br&gt;👍/👎 · no IP stored&lt;br&gt;on-demand" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;html=1;fontSize=9;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;verticalLabelPosition=bottom;verticalAlign=top;align=center;" vertex="1" parent="1">
+        <mxCell id="db-16" value="&lt;b&gt;DynamoDB debbie-feedback&lt;/b&gt;&lt;br&gt;thumbs up/down · no IP stored&lt;br&gt;on-demand" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;html=1;fontSize=9;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;verticalLabelPosition=bottom;verticalAlign=top;align=center;" vertex="1" parent="1">
           <mxGeometry x="680" y="360" width="48" height="48" as="geometry" />
         </mxCell>
         <mxCell id="db-17" value="&lt;b&gt;S3 debbie-kb&lt;/b&gt; (private)&lt;br&gt;docs/ · index/&amp;lt;version&amp;gt;/&lt;br&gt;versioned · SSE-S3 · TLS-only" style="sketch=0;outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;html=1;fontSize=9;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;verticalLabelPosition=bottom;verticalAlign=top;align=center;" vertex="1" parent="1">
@@ -2163,7 +2158,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="dbs-1" value="&lt;b style=&quot;font-size:20px&quot;&gt;Debbie — whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="dbs-1" value="&lt;b style=&quot;font-size:20px&quot;&gt;Debbie: whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="20" y="8" width="600" height="30" as="geometry" />
         </mxCell>
         <mxCell id="dbs-2" value="Last updated: 2026-11-25 · RAG chat assistant for DEVCON chapter officers · black = request path (1–6), green = document upload (A1–A3), dashed = deploy" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontColor=#5F6368;" vertex="1" parent="1">
@@ -2245,16 +2240,16 @@
         <mxCell id="dbs-26" value="OIDC deploy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeColor=#7B1FA2;strokeWidth=2;fontSize=12;fontStyle=1;fontColor=#7B1FA2;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;endSize=7;dashed=1;dashPattern=8 5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.15;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="dbs-25" target="dbs-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="dbs-27" value="🔒 &lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Secret in SSM · OIDC, no keys&lt;br&gt;Throttles + per-IP limits" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="dbs-27" value="&lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Secret in SSM · OIDC, no keys&lt;br&gt;Throttles + per-IP limits" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="20" y="300" width="185" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="dbs-28" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Multi-AZ managed services&lt;br&gt;Smoke-tested before traffic moves" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="dbs-28" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Multi-AZ managed services&lt;br&gt;Smoke-tested before traffic moves" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="430" y="462" width="185" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="dbs-29" value="💰 &lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;In-memory index, no vector DB&lt;br&gt;No VPC/NAT · ~$0 when idle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="dbs-29" value="&lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;In-memory index, no vector DB&lt;br&gt;No VPC/NAT · ~$0 when idle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="625" y="462" width="185" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="dbs-30" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Cache repeat answers in DynamoDB&lt;br&gt;(tokens are the real cost)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
+        <mxCell id="dbs-30" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Cache repeat answers in DynamoDB&lt;br&gt;(tokens are the real cost)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1;fontSize=11;fontColor=#202124;align=left;verticalAlign=top;spacing=6;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="820" y="462" width="185" height="70" as="geometry" />
         </mxCell>
       </root>
@@ -2583,16 +2578,16 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="s-n-sec" value="🔒 &lt;b&gt;Security&lt;/b&gt;&lt;br&gt;API port: CloudFront only · S3 private (OAC)&lt;br&gt;no AWS keys (instance role) · RLS on data" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
+        <mxCell id="s-n-sec" value="&lt;b&gt;Security&lt;/b&gt;&lt;br&gt;API port: CloudFront only · S3 private (OAC)&lt;br&gt;no AWS keys (instance role) · RLS on data" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
           <mxGeometry x="420" y="140" width="290" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="s-n-rel" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;1 AZ, 1 pod: accepted SPOF · probes&lt;br&gt;auto rollback on bad deploy · retry pre-stream" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
+        <mxCell id="s-n-rel" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;1 AZ, 1 pod: accepted SPOF · probes&lt;br&gt;auto rollback on bad deploy · retry pre-stream" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
           <mxGeometry x="343" y="345" width="266" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="s-n-cost" value="💰 &lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;k3s on one t4g.medium, not EKS + ALB + NAT&lt;br&gt;≈ $8.60/week, run on demand" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
+        <mxCell id="s-n-cost" value="&lt;b&gt;Cost/scale&lt;/b&gt;&lt;br&gt;k3s on one t4g.medium, not EKS + ALB + NAT&lt;br&gt;≈ $8.60/week, run on demand" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
           <mxGeometry x="650" y="505" width="290" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="s-n-next" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;verify Supabase JWT on /api&lt;br&gt;+ per-user quotas, WAF limits" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
+        <mxCell id="s-n-next" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;verify Supabase JWT on /api&lt;br&gt;+ per-user quotas, WAF limits" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#232F3E;" vertex="1" parent="1">
           <mxGeometry x="780" y="345" width="200" height="62" as="geometry" />
         </mxCell>
       </root>
@@ -3074,19 +3069,19 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ihts-v-1" value="&lt;b style=&quot;font-size:20px&quot;&gt;Imheretravels — whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="ihts-v-1" value="&lt;b style=&quot;font-size:20px&quot;&gt;Imheretravels: whiteboard version&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="20" y="8" width="600" height="30" as="geometry" />
         </mxCell>
         <mxCell id="ihts-v-2" value="Last updated: 2026-11-25 · blue = request path (numbered) · green = async/backup · dashed purple = CI/CD" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=11;fontColor=#5F6368;" vertex="1" parent="1">
           <mxGeometry x="20" y="38" width="700" height="18" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-3" value="☁ Vercel" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-3" value="Vercel" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="95" y="170" width="360" height="200" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-4" value="☁ Google Cloud · Firebase (Singapore)" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#1A73E8;strokeWidth=2;fontColor=#1A73E8;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-4" value="Google Cloud · Firebase (Singapore)" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#1A73E8;strokeWidth=2;fontColor=#1A73E8;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="485" y="170" width="330" height="315" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-5" value="☁ AWS · 2nd account" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#FF9900;strokeWidth=2;fontColor=#FF9900;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-5" value="AWS · 2nd account" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 5;strokeColor=#FF9900;strokeWidth=2;fontColor=#FF9900;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="835" y="395" width="160" height="120" as="geometry" />
         </mxCell>
         <mxCell id="ihts-v-6" value="Customers&lt;br&gt;+ staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#202124;strokeWidth=2;fillColor=#FFFFFF;fontSize=13;fontFamily=Helvetica;" vertex="1" parent="1">
@@ -3165,16 +3160,16 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ihts-v-25" value="💰 &lt;b&gt;Cost&lt;/b&gt;&lt;br&gt;Serverless, pay per use, under $50/month.&lt;br&gt;No servers, VPC or NAT; one region." style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#FFF4C2;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-25" value="&lt;b&gt;Cost&lt;/b&gt;&lt;br&gt;Serverless, pay per use, under $50/month.&lt;br&gt;No servers, VPC or NAT; one region." style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#FFF4C2;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="95" y="80" width="250" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-26" value="🔒 &lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Server role checks · default-deny DB rules&lt;br&gt;Signed Stripe webhook · keyless OIDC backup" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#FCE8E6;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-26" value="&lt;b&gt;Security&lt;/b&gt;&lt;br&gt;Server role checks · default-deny DB rules&lt;br&gt;Signed Stripe webhook · keyless OIDC backup" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#FCE8E6;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="215" y="395" width="265" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-27" value="♻️ &lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Managed multi-zone · idempotent webhook&lt;br&gt;Locked off-site backup, checked daily" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#E6F4EA;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-27" value="&lt;b&gt;Reliability&lt;/b&gt;&lt;br&gt;Managed multi-zone · idempotent webhook&lt;br&gt;Locked off-site backup, checked daily" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#E6F4EA;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="485" y="500" width="260" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="ihts-v-28" value="📈 &lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Queue emails (Cloud Tasks)&lt;br&gt;+ transactional provider" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#E8F0FE;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="ihts-v-28" value="&lt;b&gt;Next at 10×&lt;/b&gt;&lt;br&gt;Queue emails (Cloud Tasks)&lt;br&gt;+ transactional provider" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;strokeColor=#BDBDBD;fillColor=#E8F0FE;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="790" y="530" width="205" height="62" as="geometry" />
         </mxCell>
       </root>
